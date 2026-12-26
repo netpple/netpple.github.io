@@ -103,6 +103,13 @@
           url: "docs/deepdive-into-kubernetes/k8s-controller-manager"
         - title: kubelet
           url: "docs/deepdive-into-kubernetes/k8s-kubelet"
+    - title: "쿼리파이 핸즈온"
+      url: "docs/querypie-handson"
+      children:
+        - title: 목차
+          url: "docs/querypie-handson/#목차"
+        - title: "1편.쿠버네티스, 멀티클러스터 어떻게 관리하세요?"
+          url: "docs/querypie-handson/multiple-kubernetes-with-querypie-kac"
 - title: "Posts"
   url: "news/"
   links:

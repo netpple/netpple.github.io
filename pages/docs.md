@@ -211,14 +211,14 @@ description: 주제별 시리즈와 엔트리를 빠르게 탐색할 수 있는 
         <span>{{ querypie_entry_count }} {{ querypie_entry_label }}</span>
         {% if latest %}<span>Latest: {{ latest.date | date: "%Y.%m.%d" }}</span>{% endif %}
       </div>
-      <h3 class="series-card__title"><a href="{{ site.baseurl }}/docs/querypie-handson/multiple-kubernetes-with-querypie-kac/">쿼리파이 핸즈온</a></h3>
+      <h3 class="series-card__title"><a href="{{ site.baseurl }}/docs/querypie-handson/multiple-kubernetes-with-querypie-kac">쿼리파이 핸즈온</a></h3>
       <p class="series-card__description">여러 Kubernetes 클러스터를 QueryPie KAC로 연결하는 실습형 엔트리를 별도 시리즈로 분리해 탐색성을 높였습니다.</p>
       <ol class="entry-card__list">
         {% for series_entry in querypie_series_entries %}
           <li><a href="{{ series_entry.url | prepend: site.baseurl }}">{{ series_entry.title }}</a>{% if series_entry.date %} · {{ series_entry.date | date: "%Y.%m.%d" }}{% endif %}</li>
         {% endfor %}
       </ol>
-      <a class="entry-card__cta" href="{{ site.baseurl }}/docs/querypie-handson/multiple-kubernetes-with-querypie-kac/">엔트리 바로 보기 →</a>
+      <a class="entry-card__cta" href="{{ site.baseurl }}/docs/querypie-handson/multiple-kubernetes-with-querypie-kac">엔트리 바로 보기 →</a>
     </article>
   </div>
 </section>
