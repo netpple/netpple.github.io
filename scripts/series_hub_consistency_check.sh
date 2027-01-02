@@ -50,12 +50,12 @@ if ! grep -Eq 'data-series-explorer-sort|id="series-entry-sort"' "${clean_file}"
 fi
 
 chip_targets="$(
-  (grep -Eo 'href="#series-(istio|container|kubernetes|data|querypie)"' "${clean_file}" || true) \
+  (grep -Eo 'href="#series-(istio|container|kubernetes|data|querypie|us-cyber|eu-cyber)"' "${clean_file}" || true) \
     | sed -E 's/^href="#|"$//g' \
     | sort -u
 )"
 section_ids="$(
-  (grep -Eo 'id="series-(istio|container|kubernetes|data|querypie)"' "${clean_file}" || true) \
+  (grep -Eo 'id="series-(istio|container|kubernetes|data|querypie|us-cyber|eu-cyber)"' "${clean_file}" || true) \
     | sed -E 's/^id="|"$//g' \
     | sort -u
 )"
@@ -72,15 +72,15 @@ series_card_count="$(
   (grep -o 'class="series-card"' "${clean_file}" || true) | wc -l | tr -d ' '
 )"
 
-if [[ "${chip_count}" != "5" ]]; then
+if [[ "${chip_count}" != "7" ]]; then
   rm -f "${clean_file}"
-  echo "[fail] series hub expected 5 quick-jump chips but got ${chip_count}"
+  echo "[fail] series hub expected 7 quick-jump chips but got ${chip_count}"
   exit 1
 fi
 
-if [[ "${section_count}" != "5" ]]; then
+if [[ "${section_count}" != "7" ]]; then
   rm -f "${clean_file}"
-  echo "[fail] series hub expected 5 index sections but got ${section_count}"
+  echo "[fail] series hub expected 7 index sections but got ${section_count}"
   exit 1
 fi
 
@@ -96,9 +96,9 @@ if [[ "${series_explorer_item_count}" -lt "20" ]]; then
   exit 1
 fi
 
-if [[ "${series_card_count}" != "5" ]]; then
+if [[ "${series_card_count}" != "7" ]]; then
   rm -f "${clean_file}"
-  echo "[fail] series hub expected 5 series cards but got ${series_card_count}"
+  echo "[fail] series hub expected 7 series cards but got ${series_card_count}"
   exit 1
 fi
 

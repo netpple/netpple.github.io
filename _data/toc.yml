@@ -103,6 +103,34 @@
           url: "docs/deepdive-into-kubernetes/k8s-controller-manager"
         - title: kubelet
           url: "docs/deepdive-into-kubernetes/k8s-kubelet"
+    - title: "미국 사이버 비상사태 시리즈 (2026.12)"
+      url: "docs/us-cyber-emergency-2026"
+      children:
+        - title: 총괄편
+          url: "docs/us-cyber-emergency-2026"
+        - title: "1탄. 메릴랜드"
+          url: "docs/us-cyber-emergency-2026/1-maryland"
+        - title: "2탄. 미주리"
+          url: "docs/us-cyber-emergency-2026/2-missouri"
+        - title: "3탄. 캔자스"
+          url: "docs/us-cyber-emergency-2026/3-kansas"
+        - title: "4탄. 와이오밍"
+          url: "docs/us-cyber-emergency-2026/4-wyoming"
+        - title: "5탄. 버지니아"
+          url: "docs/us-cyber-emergency-2026/5-virginia"
+    - title: "유럽 사이버 비상사태 시리즈 (2026.12)"
+      url: "docs/europe-cyber-emergency-2026"
+      children:
+        - title: 총괄편
+          url: "docs/europe-cyber-emergency-2026"
+        - title: "1탄. 프랑스"
+          url: "docs/europe-cyber-emergency-2026/1-france"
+        - title: "2탄. 이탈리아"
+          url: "docs/europe-cyber-emergency-2026/2-italy"
+        - title: "3탄. 네덜란드·포르투갈·몰타·독일"
+          url: "docs/europe-cyber-emergency-2026/3-banks-netherlands-portugal-malta-germany"
+        - title: "4탄. ECB·ENISA와 벨기에·영국·슬로바키아·그리스"
+          url: "docs/europe-cyber-emergency-2026/4-ecb-enisa-belgium-uk-slovakia-greece"
 - title: "Posts"
   url: "news/"
   links:
