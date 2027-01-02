@@ -1,0 +1,8 @@
+{%- comment -%}
+Builds a compact comparison key from HTML or plain text: strips markup, all whitespace,
+and punctuation, then lowercases. Used to detect when page.description repeats the
+opening of the article body (see _layouts/post.html).
+{%- endcomment -%}
+{%- assign _key = include.text | strip_html | split: " " | join: "" -%}
+{%- assign _key = _key | remove: '"' | remove: "'" | remove: "“" | remove: "”" | remove: "‘" | remove: "’" | remove: "…" | remove: "." | remove: "," | remove: ":" | remove: ";" | remove: "!" | remove: "?" | remove: "(" | remove: ")" | remove: "[" | remove: "]" | remove: "{" | remove: "}" | remove: "<" | remove: ">" | remove: "·" | remove: "•" | remove: "-" | remove: "—" | remove: "–" | remove: "_" | remove: "*" | remove: "`" | remove: "#" | remove: "/" | remove: "|" | remove: "~" | downcase -%}
+{{- _key -}}

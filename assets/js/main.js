@@ -162,6 +162,37 @@ layout: null
     });
   }
 
+  function initTocDetails(toc) {
+    var details = toc.querySelector("[data-toc-details]");
+    if (!details || typeof window.matchMedia !== "function") {
+      return;
+    }
+    var mobileQuery = window.matchMedia("(max-width: 1080px)");
+
+    function applyViewport() {
+      // Collapsed by default on narrow screens, always open on desktop.
+      details.open = !mobileQuery.matches;
+    }
+
+    applyViewport();
+    if (typeof mobileQuery.addEventListener === "function") {
+      mobileQuery.addEventListener("change", applyViewport);
+    } else if (typeof mobileQuery.addListener === "function") {
+      mobileQuery.addListener(applyViewport);
+    }
+  }
+
+  function hideToc(toc, tocDetails) {
+    if (tocDetails) {
+      tocDetails.classList.add("is-empty");
+      tocDetails.removeAttribute("open");
+    }
+    toc.classList.add("is-empty");
+    if (toc.parentElement) {
+      toc.parentElement.classList.add("article-layout--no-toc");
+    }
+  }
+
   function buildToc() {
     var container = document.querySelector("[data-article-content]");
     var toc = document.querySelector("[data-article-toc]");
@@ -175,11 +206,15 @@ layout: null
 
     var usedIds = collectUsedIds(container);
     appendHeadingAnchors(container, usedIds);
+    var tocDetails = toc.querySelector("[data-toc-details]");
     var headings = container.querySelectorAll("h2, h3");
-    if (!headings.length) {
-      toc.classList.add("is-empty");
+    if (headings.length < 3) {
+      // Short posts stay clean: hide the TOC unless there are at least 3 headings.
+      hideToc(toc, tocDetails);
       return;
     }
+
+    initTocDetails(toc);
 
     var linksById = [];
     headings.forEach(function (heading) {

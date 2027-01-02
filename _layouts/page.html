@@ -26,6 +26,7 @@ layout: default
 {% endif %}
 
 {% if is_series_page %}
+  {% assign normalized_content = content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' %}
   <article class="article-shell">
     <header class="article-header">
       <p class="article-header__eyebrow">{% if is_series_landing %}Series{% else %}Series entry{% endif %}</p>
@@ -34,49 +35,59 @@ layout: default
       <div class="article-meta">
         <a class="entry-card__cta" href="{{ site.baseurl }}/docs/">Series Hub</a>
         {% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% endif %}
+        {% unless is_series_landing %}{% include reading-time.html html=normalized_content %}{% endunless %}
         {% if page.version %}<span class="badge">{{ page.version }}</span>{% endif %}
         {% if page.badges %}{% for badge in page.badges %}<span class="badge badge-{{ badge.type }}">{{ badge.tag }}</span>{% endfor %}{% endif %}
       </div>
-      {% if page.tags %}
-        <div class="chip-row chip-row--offset">
-          {% for tag in page.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
-        </div>
-      {% endif %}
-      {% if page.histories %}
-        <ul class="article-history">
-          {% for history in page.histories %}
-            <li>
-              <span>{{ history.description }}</span>
-              <time datetime="{{ history.date | date_to_xmlschema }}">{{ history.date | date: "%Y.%m.%d %H:%M" }}</time>
-            </li>
-          {% endfor %}
-        </ul>
-      {% endif %}
     </header>
 
     <div class="article-layout">
-      {% assign normalized_content = content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' %}
       <div class="article-content" data-article-content>
         {{ normalized_content }}
       </div>
       <aside class="article-toc" data-article-toc>
-        <p class="article-toc__title">Table of contents</p>
-        <ul class="article-toc__list" data-toc-list></ul>
-        {% if page.label %}
-          {% assign related_series_entries = site.docs | where: "label", page.label %}
-          {% if related_series_entries.size > 1 %}
-            <div class="article-series">
-              <p class="article-series__title">{{ page_series_label_display }} · Series</p>
-              <ul class="article-series__list">
-                {% for series_entry in related_series_entries limit:8 %}
-                  <li><a href="{{ series_entry.url | prepend: site.baseurl }}">{{ series_entry.title }}</a></li>
-                {% endfor %}
-              </ul>
-            </div>
+        <details class="article-toc__details" data-toc-details open>
+          <summary class="article-toc__title article-toc__summary">
+            <span class="article-toc__summary-label article-toc__summary-label--desktop">Table of contents</span>
+            <span class="article-toc__summary-label article-toc__summary-label--mobile">목차 보기</span>
+          </summary>
+          <ul class="article-toc__list" data-toc-list></ul>
+          {% if page.label %}
+            {% assign related_series_entries = site.docs | where: "label", page.label %}
+            {% if related_series_entries.size > 1 %}
+              <div class="article-series">
+                <p class="article-series__title">{{ page_series_label_display }} · Series</p>
+                <ul class="article-series__list">
+                  {% for series_entry in related_series_entries limit:8 %}
+                    <li><a href="{{ series_entry.url | prepend: site.baseurl }}">{{ series_entry.title }}</a></li>
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endif %}
           {% endif %}
-        {% endif %}
+        </details>
       </aside>
     </div>
+
+    {% if page.tags or page.histories %}
+      <footer class="article-footer">
+        {% if page.tags %}
+          <div class="chip-row">
+            {% for tag in page.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
+          </div>
+        {% endif %}
+        {% if page.histories %}
+          <ul class="article-history">
+            {% for history in page.histories %}
+              <li>
+                <span>{{ history.description }}</span>
+                <time datetime="{{ history.date | date_to_xmlschema }}">{{ history.date | date: "%Y.%m.%d %H:%M" }}</time>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </footer>
+    {% endif %}
   </article>
   {% if page.comments %}
     {% include comment_utterances.html %}
@@ -97,6 +108,8 @@ layout: default
       {% assign intro_eyebrow = "Search" %}
     {% elsif page.url == "/tags/" %}
       {% assign intro_eyebrow = "Tags" %}
+    {% elsif page.url == "/categories/" or page.url == "/categories/ai-security/" %}
+      {% assign intro_eyebrow = "Categories" %}
     {% endif %}
     {% unless hide_page_intro %}
       <header class="page-intro">

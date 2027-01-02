@@ -146,6 +146,34 @@ description: 클라우드 네이티브와 분산 시스템 운영 경험을 정�
 <section class="home-section">
   <div class="home-about-panel">
     <div>
+      <p class="section-heading__kicker">Category</p>
+      <h2 class="home-about-panel__title">AI 보안 카테고리</h2>
+      <p class="home-about-panel__text">
+        보안 사고·취약점, AI 에이전트 거버넌스, 접근통제에 관한 포스트를 한곳에 모았습니다.
+      </p>
+      <div class="button-row button-row--offset">
+        <a class="button button--primary" href="{{ site.baseurl }}/categories/ai-security/">AI 보안 포스트 보기</a>
+        <a class="button button--ghost" href="{{ site.baseurl }}/categories/">전체 카테고리</a>
+      </div>
+    </div>
+    {% assign ai_security_posts = site.categories["AI 보안"] %}
+    {% assign ai_security_latest = ai_security_posts | first %}
+    <div class="home-about-panel__meta">
+      <div class="home-about-panel__meta-item">
+        <p class="home-about-panel__meta-label">Posts</p>
+        <p class="home-about-panel__meta-value">{{ ai_security_posts | size }}편</p>
+      </div>
+      <div class="home-about-panel__meta-item">
+        <p class="home-about-panel__meta-label">Latest</p>
+        <p class="home-about-panel__meta-value">{% if ai_security_latest %}{{ ai_security_latest.date | date: "%Y.%m.%d" }}{% else %}-{% endif %}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="home-about-panel">
+    <div>
       <h2 class="home-about-panel__title">About Sam</h2>
       <p class="home-about-panel__text">
         김삼영은 QueryPie CTO로 일하고 있으며, 카카오/카카오엔터프라이즈에서 검색 클라우드와 플랫폼 전환을 이끈 경험을
