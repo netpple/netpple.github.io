@@ -123,7 +123,7 @@ hidden_home="${hidden_dir}/_site_edge_hidden/index.html"
 hidden_archive="${hidden_dir}/_site_edge_hidden/announcements/index.html"
 hidden_search="${hidden_dir}/_site_edge_hidden/search/index.html"
 
-assert_contains "${hidden_home}" "${active_announcement_title}" "active announcement still renders on Home"
+assert_not_contains "${hidden_home}" "${active_announcement_title}" "unpinned announcement stays off Home"
 assert_contains "${hidden_archive}" "${active_announcement_title}" "active announcement still renders in archive"
 assert_contains "${hidden_search}" '"categories": "announcement"' "active announcement stays in search index"
 assert_contains "${hidden_search}" "\"url\": \"${active_announcement_url}\"" "active announcement detail url stays in search index"
@@ -166,7 +166,7 @@ EOF
 "${WORKDIR}/scripts/announcement_content_check.sh" "${expired_pinned_dir}/_announcements" >/dev/null
 echo "[ok] expired pinned announcement does not fail active pinned validation"
 
-echo "[edge] case 4: latest active unpinned announcement still appears on Home"
+echo "[edge] case 4: unpinned active announcements stay off Home"
 unpinned_dir="${tmp_root}/unpinned"
 rsync -a --exclude '.git' "${WORKDIR}/" "${unpinned_dir}/" >/dev/null
 find "${unpinned_dir}/_announcements" -name '*.md' -type f -exec perl -0pi -e 's/pinned: true/pinned: false/g' {} +
@@ -174,7 +174,30 @@ build_temp_site "${unpinned_dir}" "_site_edge_unpinned"
 
 unpinned_home="${unpinned_dir}/_site_edge_unpinned/index.html"
 
-assert_contains "${unpinned_home}" 'home-announcement__title|Announcement' "Home still renders compact announcement slot when only unpinned announcements exist"
-assert_not_contains "${unpinned_home}" '>\s*Pinned\s*<' "Home does not show pinned badge when only unpinned announcements exist"
+assert_not_contains "${unpinned_home}" 'home-announcement__title|home-announcement-list__item' "Home omits the announcement slot when only unpinned announcements exist"
+assert_contains "${unpinned_home}" 'Start Here' "Home still flows directly into Start Here when only unpinned announcements exist"
+
+echo "[edge] case 5: active pinned announcement renders on Home"
+pinned_dir="${tmp_root}/pinned"
+rsync -a --exclude '.git' "${WORKDIR}/" "${pinned_dir}/" >/dev/null
+cat > "${pinned_dir}/_announcements/pinned-active.md" <<'EOF'
+---
+title: pinned 공지 테스트
+summary: 이 공지는 pinned 상태라 홈에 노출되어야 합니다.
+date: 2026-03-19 09:00:00 +0900
+cta_label: pinned 공지 보기
+cta_url: /announcements/pinned-active/
+pinned: true
+published: true
+---
+
+validation only
+EOF
+build_temp_site "${pinned_dir}" "_site_edge_pinned"
+
+pinned_home="${pinned_dir}/_site_edge_pinned/index.html"
+
+assert_contains "${pinned_home}" 'pinned 공지 테스트' "pinned announcement renders on Home"
+assert_contains "${pinned_home}" 'Pinned' "pinned announcement shows Pinned badge on Home"
 
 echo "[pass] announcement edge case check"
