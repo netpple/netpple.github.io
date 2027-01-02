@@ -226,7 +226,7 @@ badges:
 
 - PANews English, "Citi's Seven 2027 Cybersecurity Predictions: Enterprises Forced to Pay an 'AI Tax,' Niche Software Set for a Commercial Breakout, Rich Valuations Just the Beginning" (2026-12-31, 월스트리트견문 번역) — <https://www.panews.io/articles/01a2ca5b-bc77-75d7-8a12-0cac60bf9637>
 
-- 홍콩01(격롱후이 작성) 「花旗2027年網絡安全行業七大預測 企業被迫交「AI稅」｜投行觀點」 (2026-12-31 15:00) — 테크허브 뉴스 재전재: Techub News, "Citi's 7 Predictions for the Cybersecurity Industry in 2027: Companies Forced to Pay an 'AI Tax' | Investment Bank View" (2026-12-31 23:43) — <https://www.techub.news/en/articles/2affe7ef-3e31-421d-8a64-cf98777babf8>
+- 홍콩01(격롱후이 작성) 「花旗2027年網絡安全行業七大預測 企業被迫交「AI稅」｜投行觀點」 (2026-12-31 15:00) — 테크허브 뉴스 재전재: Techub News, "Citi's 7 Predictions for the Cybersecurity Industry in 2027: Companies Forced to Pay an 'AI Tax' \| Investment Bank View" (2026-12-31 23:43) — <https://www.techub.news/en/articles/2affe7ef-3e31-421d-8a64-cf98777babf8>
 
 - AI Industry Today, "Citi Expects AI Security Budgets to Shift Toward Remediation and Agent Governance" (2027-01-01 07:04 UTC) — <https://aiindustrytoday.com/news/citi-2027-ai-security-budgets/>
 
