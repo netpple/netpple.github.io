@@ -97,6 +97,8 @@ layout: default
       {% assign intro_eyebrow = "Search" %}
     {% elsif page.url == "/tags/" %}
       {% assign intro_eyebrow = "Tags" %}
+    {% elsif page.url == "/categories/" or page.url == "/categories/ai-security/" %}
+      {% assign intro_eyebrow = "Categories" %}
     {% endif %}
     {% unless hide_page_intro %}
       <header class="page-intro">
