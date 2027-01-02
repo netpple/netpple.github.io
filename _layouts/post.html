@@ -1,45 +1,124 @@
 ---
 layout: default
 ---
+{% assign normalized_content = content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' %}
+
+{%- comment -%}
+Hide the visible description when it repeats the opening of the post body.
+meta description / og:description in head.html still use page.description.
+{%- endcomment -%}
+{% capture desc_key %}{% include text-key.html text=page.description %}{% endcapture %}
+{% assign desc_key = desc_key | slice: 0, 32 %}
+{% capture content_key %}{% include text-key.html text=normalized_content %}{% endcapture %}
+{% assign content_key = content_key | slice: 0, 500 %}
+{% assign desc_visible = false %}
+{% if page.description %}
+  {% assign desc_visible = true %}
+  {% if desc_key.size >= 16 and content_key contains desc_key %}
+    {% assign desc_visible = false %}
+  {% endif %}
+{% endif %}
 <article class="article-shell">
   <header class="article-header">
     <p class="article-header__eyebrow">Post</p>
     <h1 class="article-header__title">{{ page.title }}</h1>
-    {% if page.description %}<p class="article-header__description">{{ page.description }}</p>{% endif %}
+    {% if desc_visible %}<p class="article-header__description">{{ page.description }}</p>{% endif %}
     <div class="article-meta">
       <a class="entry-card__cta" href="{{ site.baseurl }}/news/">All Posts</a>
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>
+      {% include reading-time.html html=normalized_content %}
       <span class="badge">{{ page.version | default: "v1.0" }}</span>
-      {% if page.badges %}{% for badge in page.badges %}<span class="badge badge-{{ badge.type }}">{{ badge.tag }}</span>{% endfor %}{% endif %}
-      {% if page.categories %}<span class="badge badge-secondary">{{ page.categories | join: ", " }}</span>{% endif %}
-    </div>
-    {% if page.tags %}
-      <div class="chip-row chip-row--offset">
-        {% for tag in page.tags %}<span class="chip">{{ tag }}</span>{% endfor %}
-      </div>
-    {% endif %}
-    {% if page.histories %}
-      <ul class="article-history">
-        {% for history in page.histories %}
-          <li>
-            <span>{{ history.description }}</span>
-            <time datetime="{{ history.date | date_to_xmlschema }}">{{ history.date | date: "%Y.%m.%d %H:%M" }}</time>
-          </li>
+      {% assign rendered_keys = "|" %}
+      {% if page.badges %}
+        {% for badge in page.badges %}
+          {% assign badge_key = badge.tag | strip | downcase | remove: " " %}
+          {% assign badge_needle = badge_key | prepend: "|" | append: "|" %}
+          {% unless rendered_keys contains badge_needle %}
+            <span class="badge badge-{{ badge.type }}">{{ badge.tag }}</span>
+            {% assign rendered_keys = rendered_keys | append: badge_key | append: "|" %}
+          {% endunless %}
         {% endfor %}
-      </ul>
-    {% endif %}
+      {% endif %}
+      {% assign category_remainder = "" %}
+      {% if page.categories %}
+        {% for category in page.categories %}
+          {% assign category_key = category | strip | downcase | remove: " " %}
+          {% assign category_needle = category_key | prepend: "|" | append: "|" %}
+          {% unless rendered_keys contains category_needle %}
+            {% if category_remainder == "" %}
+              {% assign category_remainder = category %}
+            {% else %}
+              {% assign category_remainder = category_remainder | append: ", " | append: category %}
+            {% endif %}
+            {% assign rendered_keys = rendered_keys | append: category_key | append: "|" %}
+          {% endunless %}
+        {% endfor %}
+      {% endif %}
+      {% if category_remainder != "" %}<span class="badge badge-secondary">{{ category_remainder }}</span>{% endif %}
+    </div>
   </header>
 
   <div class="article-layout">
-    {% assign normalized_content = content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' %}
     <div class="article-content" data-article-content>
       {{ normalized_content }}
     </div>
     <aside class="article-toc" data-article-toc>
-      <p class="article-toc__title">Table of contents</p>
-      <ul class="article-toc__list" data-toc-list></ul>
+      <details class="article-toc__details" data-toc-details open>
+        <summary class="article-toc__title article-toc__summary">
+          <span class="article-toc__summary-label article-toc__summary-label--desktop">Table of contents</span>
+          <span class="article-toc__summary-label article-toc__summary-label--mobile">목차 보기</span>
+        </summary>
+        <ul class="article-toc__list" data-toc-list></ul>
+      </details>
     </aside>
   </div>
+
+  {% capture tag_chips %}
+    {% for tag in page.tags %}
+      {% assign tag_key = tag | strip | downcase | remove: " " %}
+      {% assign tag_needle = tag_key | prepend: "|" | append: "|" %}
+      {% unless rendered_keys contains tag_needle %}<span class="chip">{{ tag }}</span>{% assign rendered_keys = rendered_keys | append: tag_key | append: "|" %}{% endunless %}
+    {% endfor %}
+  {% endcapture %}
+  {% assign tag_chips = tag_chips | strip %}
+  {% if tag_chips != "" or page.histories %}
+    <footer class="article-footer">
+      {% if tag_chips != "" %}
+        <div class="chip-row">
+          {{ tag_chips }}
+        </div>
+      {% endif %}
+      {% if page.histories %}
+        <ul class="article-history">
+          {% for history in page.histories %}
+            <li>
+              <span>{{ history.description }}</span>
+              <time datetime="{{ history.date | date_to_xmlschema }}">{{ history.date | date: "%Y.%m.%d %H:%M" }}</time>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </footer>
+  {% endif %}
+
+  {% if page.previous or page.next %}
+    <nav class="article-pager" aria-label="이전 글과 다음 글">
+      {% if page.previous %}
+        <a class="article-pager__link article-pager__link--prev" href="{{ page.previous.url | prepend: site.baseurl }}" rel="prev">
+          <span class="article-pager__label">← 이전 글</span>
+          <span class="article-pager__title">{{ page.previous.title }}</span>
+        </a>
+      {% else %}
+        <span class="article-pager__spacer" aria-hidden="true"></span>
+      {% endif %}
+      {% if page.next %}
+        <a class="article-pager__link article-pager__link--next" href="{{ page.next.url | prepend: site.baseurl }}" rel="next">
+          <span class="article-pager__label">다음 글 →</span>
+          <span class="article-pager__title">{{ page.next.title }}</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
 </article>
 {% if page.comments %}
   {% include comment_utterances.html %}

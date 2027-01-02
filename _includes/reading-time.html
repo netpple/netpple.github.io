@@ -1,0 +1,23 @@
+{%- comment -%}
+Estimated reading time (약 N분 읽기).
+Blends Korean (~500 chars/min) and English (~1200 chars/min) reading speeds using the
+average characters-per-word ratio of the text: Korean eojeol average ~3.2 chars,
+English words ~6 chars. Pure Korean text -> 500 chars/min, pure English -> 1200 chars/min,
+mixed text lands in between. Usage: include reading-time.html with html=content (HTML string).
+{%- endcomment -%}
+{%- assign rt_tokens = include.html | strip_html | split: " " -%}
+{%- assign rt_words = rt_tokens | size -%}
+{%- assign rt_chars = rt_tokens | join: "" | size -%}
+{%- assign rt_minutes = 1 -%}
+{%- if rt_words > 0 and rt_chars > 0 -%}
+  {%- assign rt_ratio = rt_chars | times: 1.0 | divided_by: rt_words -%}
+  {%- if rt_ratio > 6.0 -%}{%- assign rt_ratio = 6.0 -%}{%- endif -%}
+  {%- assign rt_korean = 6.0 | minus: rt_ratio | divided_by: 2.8 -%}
+  {%- if rt_korean < 0.0 -%}{%- assign rt_korean = 0.0 -%}{%- endif -%}
+  {%- if rt_korean > 1.0 -%}{%- assign rt_korean = 1.0 -%}{%- endif -%}
+  {%- assign rt_penalty = rt_korean | times: 700.0 -%}
+  {%- assign rt_speed = 1200.0 | minus: rt_penalty -%}
+  {%- assign rt_minutes = rt_chars | times: 1.0 | divided_by: rt_speed | ceil -%}
+  {%- if rt_minutes < 1 -%}{%- assign rt_minutes = 1 -%}{%- endif -%}
+{%- endif -%}
+<span class="article-meta__reading">약 {{ rt_minutes }}분 읽기</span>

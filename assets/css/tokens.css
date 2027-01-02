@@ -1,7 +1,9 @@
 :root {
-  --font-sans: "Manrope", "Noto Sans KR", "Segoe UI", sans-serif;
+  --font-sans: "Manrope", "Pretendard Variable", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", "SFMono-Regular", "Consolas", monospace;
   --container-max: 1180px;
+  --article-measure: 44rem;
+  --article-line-height: 1.85;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
