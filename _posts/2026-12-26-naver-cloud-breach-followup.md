@@ -35,7 +35,7 @@ badges:
 12/25 공식 공지: https://www.ncloud.com/support/notice/all/2369
 어제 글: https://www.linkedin.com/feed/update/urn:li:activity:7542164529334501376/
 
-#네이버클라우드 #클라우드보안 #쿠버네티스 #침해사고 #사이버보안 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#네이버클라우드 \#클라우드보안 \#쿠버네티스 \#침해사고 \#사이버보안 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

@@ -38,7 +38,7 @@ AI는 사람이 잘 신경 쓰지 않는 주변부 허점까지 찾아냅니다.
 
 원문 공지: https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/
 
-#AI보안 #제로데이 #사이버보안 #PaperCut #에이전트보안 #쿼리파이 #지능통제
+\#AI보안 \#제로데이 \#사이버보안 \#PaperCut \#에이전트보안 \#쿼리파이 \#지능통제
 
 ## 출처
 

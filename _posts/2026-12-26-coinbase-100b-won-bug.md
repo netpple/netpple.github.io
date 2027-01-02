@@ -35,7 +35,7 @@ badges:
 
 https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
 
-#코인베이스 #암호화폐 #보안사고 #입금처리버그 #사이버보안 #접근통제 #AI보안 #쿼리파이 #QueryPie
+\#코인베이스 \#암호화폐 \#보안사고 \#입금처리버그 \#사이버보안 \#접근통제 \#AI보안 \#쿼리파이 \#QueryPie
 
 ## 출처
 

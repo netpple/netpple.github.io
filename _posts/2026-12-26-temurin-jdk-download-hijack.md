@@ -35,7 +35,7 @@ badges:
 
 https://safedep.io/blog/adoptium-ci-secrets
 
-#공급망보안 #Temurin #Java #GitHubActions #사이버보안 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#공급망보안 \#Temurin \#Java \#GitHubActions \#사이버보안 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

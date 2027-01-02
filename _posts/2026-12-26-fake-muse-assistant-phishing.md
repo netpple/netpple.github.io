@@ -34,7 +34,7 @@ badges:
 
 https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/
 
-#가짜뮤즈 #뮤즈 #AI비서 #AI에이전트 #가짜앱 #세션탈취 #사이버보안 #AI보안 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#가짜뮤즈 \#뮤즈 \#AI비서 \#AI에이전트 \#가짜앱 \#세션탈취 \#사이버보안 \#AI보안 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

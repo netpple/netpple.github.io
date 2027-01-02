@@ -28,7 +28,7 @@ badges:
 
 https://www.dailysecu.com/news/articleView.html?idxno=210496
 
-#네이버클라우드 #클라우드보안 #침해사고 #사이버보안 #KISA
+\#네이버클라우드 \#클라우드보안 \#침해사고 \#사이버보안 \#KISA
 
 ## 출처
 

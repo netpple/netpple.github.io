@@ -36,7 +36,7 @@ badges:
 
 https://www.dailysecu.com/news/articleView.html?idxno=210511
 
-#사이버보안 #AI보안 #SANS #접근통제 #지능통제 #보안거버넌스 #쿼리파이 #QueryPie
+\#사이버보안 \#AI보안 \#SANS \#접근통제 \#지능통제 \#보안거버넌스 \#쿼리파이 \#QueryPie
 
 ## 출처
 

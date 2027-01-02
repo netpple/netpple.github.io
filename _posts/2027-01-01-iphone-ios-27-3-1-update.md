@@ -29,7 +29,7 @@ badges:
 
 설정 → 일반 → 소프트웨어 업데이트, 지금 한 번만 눌러 두세요.
 
-#QueryPie #지능통제AIG #접근통제ACP
+\#QueryPie \#지능통제AIG \#접근통제ACP
 
 ## 출처
 

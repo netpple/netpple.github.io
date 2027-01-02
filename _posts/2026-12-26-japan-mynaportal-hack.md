@@ -34,7 +34,7 @@ badges:
 
 https://www.dailysecu.com/news/articleView.html?idxno=210505
 
-#일본 #마이나포털 #전자정부 #개인정보유출 #사이버보안 #해킹 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#일본 \#마이나포털 \#전자정부 \#개인정보유출 \#사이버보안 \#해킹 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

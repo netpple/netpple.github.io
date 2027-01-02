@@ -42,7 +42,7 @@ badges:
 - 대한민국 정책브리핑 (2026.12.18): https://www.korea.kr/briefing/policyBriefingView.do?newsId=156794483
 - 연합뉴스 (2026.12.21): https://www.yna.co.kr/view/AKR20261221158500001
 
-#사이버보안 #해커무력화협의체 #AI해킹 #정보보호 #개인정보보호 #쿼리파이
+\#사이버보안 \#해커무력화협의체 \#AI해킹 \#정보보호 \#개인정보보호 \#쿼리파이
 
 ## 출처
 

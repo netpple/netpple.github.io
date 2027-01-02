@@ -29,7 +29,7 @@ AI를 지키려고 둔 게이트웨이 자체도 이제 공격 표면입니다.
 프롬프트 말고 런타임 권한·본문 검사가 핵심입니다.
 
 https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now
-#MCP #AI보안 #AIGateway #에이전트거버넌스 #QueryPie #쿼리파이 #지능통제AIG #접근통제ACP
+\#MCP \#AI보안 \#AIGateway \#에이전트거버넌스 \#QueryPie \#쿼리파이 \#지능통제AIG \#접근통제ACP
 
 ## 원본 게시
 

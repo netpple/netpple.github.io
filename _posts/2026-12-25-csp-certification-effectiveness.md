@@ -27,7 +27,7 @@ ISMS나 CSAP, CSP 안전성 평가 모두 기업에 면죄부를 주기 위한 �
 
 https://zdnet.co.kr/view/?no=20261225205751
 
-#클라우드보안 #ISMS #CSAP #CSP안전성평가 #쿠버네티스 #금융보안
+\#클라우드보안 \#ISMS \#CSAP \#CSP안전성평가 \#쿠버네티스 \#금융보안
 
 ## 출처
 
