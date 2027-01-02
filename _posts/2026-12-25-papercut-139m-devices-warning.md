@@ -4,7 +4,7 @@ version: v1.0
 description: "호주 PaperCut NG/MF가 12/24 이례적으로 긴급 사전 공지를 냈습니다. 하버드·옥스퍼드·UN·스타벅스 등 8.9만 개 기관이 쓰는 프로그램입니다. (B Corp 공식 프로필 기준, PaperCut FAQ는 6만 개+…"
 date: 2026-12-25 10:13:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 제로데이
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 195개국 1.39억 명이 쓰는 복합기 SW 해킹 경고, 12/24
 

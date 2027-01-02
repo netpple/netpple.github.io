@@ -4,7 +4,7 @@ version: v1.0
 description: "2026년 12월 21일 뉴시스 보도에 따르면 현대차증권에서 고객 1만 9,225명의 개인정보가 유출됐습니다. 12월 18일 오후 11시 모바일 홈페이지 일반고객 서비스 항목을 통해 침해사고가 발생했고, 30분 뒤(오후 11시…"
 date: 2026-12-22 07:22:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 사이버보안
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 매일 같은 보안 사고 소식에, 무뎌지고 있는 건 아닐까요.
 

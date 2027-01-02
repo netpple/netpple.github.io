@@ -4,13 +4,13 @@ version: v1.0
 description: "12월 16일 일본 돈키호테 운영사(PPIH)의 전자결제 서비스 ‘마지카(majica)’ 서버에서 비인가 접근이 탐지돼, 18일 공지 기준 약 75만 건(748,515건)의 고객 정보가 유출됐습니다. 유출된 매장·콜센터 상담…"
 date: 2026-12-20 16:07:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안사고
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 요새 엔저로 일본 관광 많이들 가시는데, 돈키호테가 해킹당했네요.
 

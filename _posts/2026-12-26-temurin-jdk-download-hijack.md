@@ -4,7 +4,7 @@ version: v1.0
 description: "오픈소스 자바 개발도구 테무린(Temurin) 17의 리눅스용 다운로드 주소가 외부 도메인으로 바뀐 사고는, 단순 변조보다 훨씬 구체적인 정황이 드러났습니다. • 발단: 공식 봇 계정 2개(eclipse-temurin-bot,…"
 date: 2026-12-26 22:04:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 336을
 - 공급망보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 공식 JDK 다운로드 주소가 4분간 바뀌었습니다 (SafeDep 12/24 · 데일리시큐 12/26)
 

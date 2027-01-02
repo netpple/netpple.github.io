@@ -5,7 +5,7 @@ permalink: /categories/
 description: 주제별 카테고리로 포스트를 모아 봅니다.
 ---
 
-{% assign ai_security_posts = site.categories["AI 보안"] %}
+{% assign ai_security_posts = site.categories["AIㆍSecurity"] %}
 
 <div class="section-heading">
   <p class="section-heading__kicker">Category Navigation</p>
@@ -20,7 +20,7 @@ description: 주제별 카테고리로 포스트를 모아 봅니다.
       {% assign latest = ai_security_posts | first %}
       {% if latest %}<span>Latest: {{ latest.date | date: "%Y.%m.%d" }}</span>{% endif %}
     </div>
-    <h3 class="series-card__title"><a href="{{ site.baseurl }}/categories/ai-security/">AI 보안</a></h3>
+    <h3 class="series-card__title"><a href="{{ site.baseurl }}/categories/ai-security/">AIㆍSecurity</a></h3>
     <p class="series-card__description">보안 사고·취약점, AI 에이전트 거버넌스, 접근통제 관련 포스트를 최신순으로 모았습니다.</p>
     <ol class="entry-card__list">
       {% for post in ai_security_posts limit:5 %}
@@ -33,7 +33,7 @@ description: 주제별 카테고리로 포스트를 모아 봅니다.
   {% for category in site.categories %}
     {% assign category_name = category[0] %}
     {% assign category_posts = category[1] %}
-    {% unless category_name == "AI 보안" %}
+    {% unless category_name == "AIㆍSecurity" %}
     <article class="series-card">
       <div class="series-card__foot">
         <span>{{ category_posts | size }} Posts</span>

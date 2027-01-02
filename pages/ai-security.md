@@ -1,16 +1,16 @@
 ---
 layout: page
-title: AI 보안
+title: AIㆍSecurity
 permalink: /categories/ai-security/
 description: 보안 사고·취약점, AI 에이전트 거버넌스, 접근통제 관련 포스트를 최신순으로 모은 카테고리입니다.
 ---
 
-{% assign ai_security_posts = site.categories["AI 보안"] %}
+{% assign ai_security_posts = site.categories["AIㆍSecurity"] %}
 
 <section class="page-section">
   <div class="section-heading">
     <p class="section-heading__kicker">Category</p>
-    <h2 class="section-heading__title">AI 보안 포스트 {{ ai_security_posts | size }}편</h2>
+    <h2 class="section-heading__title">AIㆍSecurity 포스트 {{ ai_security_posts | size }}편</h2>
     <p class="section-heading__description">보안 사고·취약점, AI 에이전트 거버넌스, 접근통제에 관해 발행한 포스트를 최신순으로 정리했습니다.</p>
   </div>
   <div class="chip-row">

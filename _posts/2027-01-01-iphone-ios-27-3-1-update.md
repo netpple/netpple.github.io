@@ -4,7 +4,7 @@ version: v1.0
 description: "12/14 패치(27.3)된 취약점의 공격 코드가 12/27 공개되자, 해커들이 단 14시간 만에 실제 웹사이트 방문자에게 테스트를 시작했습니다. 클릭 없이 접속만으로 사파리 로그인 쿠키 탈취를 노립니다."
 date: 2027-01-01 20:14:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 아이폰, 지금 바로 iOS 27.3.1로 올리세요. (12/31 iVerify · Report URI, 1/1 매경)
 

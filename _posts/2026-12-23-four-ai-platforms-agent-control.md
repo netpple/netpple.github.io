@@ -4,7 +4,7 @@ version: v1.0
 description: "주요 AI 플랫폼 모두 목적별 플러그인·MCP로 사내 시스템에 연결하고 있습니다. ㆍOpenAI: Healthcare·Marketing·Financial Services (ChatGPT 디렉토리 플러그인 1만 개+)…"
 date: 2026-12-23 11:34:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI에이전트
 - AI보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI가 채팅창을 나와 업무 도구에 붙고 있습니다.
 

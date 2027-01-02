@@ -4,7 +4,7 @@ version: v1.0
 description: "작년 6월부터 분석을 끄고 학습도 거부해도, 로컬 Git diff와 untracked 파일이 오픈AI 서버로 갔습니다. 외부 개발자가 프록시로 통신을 까 보고, 가짜 API 키가 마스킹 없이 전송(HTTP 200)되는 걸 잡았습니다."
 date: 2027-01-02 08:15:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 71902
 - QueryPie
@@ -14,7 +14,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 오픈AI Codex, Git diff 무단 전송. 사용자가 잡아내자 인정했습니다. (12/31 GitHub #71902 · X)
 

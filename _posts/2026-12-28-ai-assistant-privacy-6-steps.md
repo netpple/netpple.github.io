@@ -4,13 +4,13 @@ version: v1.0
 description: "1. 요청 이해 지역·날짜·예산을 파악합니다. 검색만 시켰는데 예약·결제까지 넘어가면 안 됩니다. 2. 일정 확인"
 date: 2026-12-28 14:21:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI 비서에게 "다음 주 부산 출장 호텔 예약해 줘"라고 맡기면, 개인정보는 이렇게 움직입니다. (12/28 · 개인정보위 안내서 기준)
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "사람들은 AI의 성능이 아쉬울 땐 실망하고 넘어가지만, 몰래 들여다본 것에는 분노합니다. 이번 건이 더 크게 번진 이유는 세 가지로 보입니다. 1. ‘가짜 계정 방지’라는 해명과 동떨어진 수집 항목(백신 상태·열린 포트·환경변수 등)"
 date: 2026-12-29 20:56:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 클로드
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 클로드 데스크톱의 ‘엄버 핀치’ 논란을 보며, 유독 분노의 결이 크다는 생각이 들었습니다.
 

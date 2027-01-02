@@ -4,7 +4,7 @@ version: v1.0
 description: "Anthropic의 정책 변화와 계정 정지 등에 반발해 구독을 해지하고 다른 AI로 옮기자는 ‘DeClaude’ 운동이 나왔습니다. Yann LeCun도 “Time to DeClaude”라며 힘을 실었고, 개발자들 사이에서는…"
 date: 2026-12-30 17:22:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - Claude
 - DeClaude
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 DeClaude 운동, 클로드가 왜 이렇게 미운털이 박혔을까?
 

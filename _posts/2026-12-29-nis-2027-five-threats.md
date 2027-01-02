@@ -4,14 +4,14 @@ version: v1.0
 description: "눈에 띄는 대목은 3번째, ‘AI 기반 도미노 위협’입니다. AI에 과도한 접근 권한을 주거나, 보안이 취약한 외부 서비스를 연결하거나, 조직 승인 없이 AI를 쓰는 경우 피해가 여러 서비스로 연쇄 확산될 수 있다고 짚었습니다.…"
 date: 2026-12-29 14:41:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안사고
 - 접근통제
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI가 해킹 도구를 넘어 ‘해킹 통로’로 꼽혔습니다. 국정원이 오늘(12/29) 발표한 내년 5대 위협입니다.
 

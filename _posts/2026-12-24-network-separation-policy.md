@@ -4,7 +4,7 @@ version: v1.0
 description: "막으면 최신 기술도 막히고, 방어도 같이 낡습니다. 쓰기 불편해질수록 핵심 연동은 묶이고, 단절만 믿다 안쪽 통제를 놓쳐 한 번 뚫리면 그대로 번집니다. 김승주 교수가 지금 터지는 사고들을 두고 “기술 부채의 대가”라고 했습니다."
 date: 2026-12-24 18:25:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안
 - 망분리
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "다 막는 게 보안인가?"
 

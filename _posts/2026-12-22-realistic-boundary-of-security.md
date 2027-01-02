@@ -4,7 +4,7 @@ version: v1.0
 description: "첫째, 실행 권한의 경계입니다. (2026.12.21, ZDNet korea) 우리은행은 계정계를 포함한 20개 이상 업무 시스템에 MCP를 연결해 360개 이상 전산 기능을 호출할 수 있게 했습니다. 그러면서도 권한 상속,…"
 date: 2026-12-22 06:26:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - AIG
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI가 실제 업무에 붙기 시작하면서, 이제는 차단 여부만큼 권한·연동·수명주기의 경계를 어떻게 설계할지가 중요해졌습니다. 최근 보도된 세 건의 사례를 통해 살펴보겠습니다.
 

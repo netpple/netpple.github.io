@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 24~25일, 공격자가 직원 인증정보와 관련된 취약점을 이용해 독립된 클라우드 테스트 환경에 들어갔습니다. 그곳에서 Gemini 4 Hydrogen과 Carbon 두 모델의 코드 사본을 빼 갔습니다. 모델 변조나 내부자…"
 date: 2026-12-30 07:02:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 구글
 - Gemini4
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 구글에서 Gemini 4 일부 버전의 코드 사본이 유출됐습니다. (12/29 공식 발표)
 

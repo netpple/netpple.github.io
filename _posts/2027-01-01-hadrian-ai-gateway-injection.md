@@ -4,7 +4,7 @@ version: v1.0
 description: "그런데 키만 모아 두고 보안 없이 쓰면, 두 번째 Okta가 될 수도 있습니다. 미국 방산·항공 제조사 Hadrian의 사례입니다. (12/04 CSO 증언, 모의 AI 레드팀 점검) 기존 레드팀에서 ‘외부 문제없음’ 판정을…"
 date: 2027-01-01 12:16:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 요즘 회사마다 AI 게이트웨이를 도입하고 있습니다.
 그런데 키만 모아 두고 보안 없이 쓰면, 두 번째 Okta가 될 수도 있습니다.

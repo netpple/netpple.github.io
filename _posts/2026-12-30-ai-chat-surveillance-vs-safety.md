@@ -4,7 +4,7 @@ version: v1.0
 description: "AI와 나눈 사적인 대화가 수사기관에 넘어간다면, 그걸 ‘사적 감시’라고 불러야 할까요, 아니면 ‘안전 조치’라고 봐야 할까요? 조선비즈·MBC 보도에 따르면 지난 11월 15일 새벽, 한 이용자가 클로드에 룸메이트를 해치겠다는…"
 date: 2026-12-30 12:33:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - Claude
 - AI안전
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI 채팅, 사적 감시인가 안전 조치인가?
 

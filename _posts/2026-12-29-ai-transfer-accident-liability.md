@@ -4,7 +4,7 @@ version: v1.0
 description: "금융위가 내년 1월부터 본인 명의 계좌 이체를 시작으로 AI 에이전트 금융거래 실증에 들어갑니다. 하반기엔 한도 내 타인 계좌 이체까지 넓힐 계획입니다. 문제는 책임 기준입니다."
 date: 2026-12-29 16:18:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI에이전트
 - AI결제
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI에게 송금·결제를 맡겼다가 사고가 나면, 지금 법으로는 고객 과실이 될 수도 있습니다.
 

@@ -4,13 +4,13 @@ version: v1.0
 description: "자바(Java) 기반 오픈소스이고, 4.0.29~4.0.81 버전이 영향받았습니다. 문제가 된 건 딱 두 가지입니다. 1. 뒷문엔 승인 자물쇠가 없음"
 date: 2026-12-28 10:23:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 취약점
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI 비서 만드는 도구 'Atmosphere'에서 심각도 High(CVSS 7.5) 취약점이 공개됐습니다. (12/27 · GitHub 보안 권고)
 자바(Java) 기반 오픈소스이고, 4.0.29~4.0.81 버전이 영향받았습니다.

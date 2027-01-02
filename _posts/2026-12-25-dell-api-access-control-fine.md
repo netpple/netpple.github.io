@@ -4,7 +4,7 @@ version: v1.0
 description: "개보위가 델인터내셔널(한국법인)에 과징금 6억 3,400만 원과 공표명령을 의결했습니다(12/23 의결, 12/24 발표). • 탈취한 기존 포털 계정(+신규 생성 계정)으로 접속해, 제품 조회 API로 16,420명 개인정보…"
 date: 2026-12-25 14:46:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - API보안
 - API접근통제
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 API 접근통제 미흡, DELL 과징금 6억 3,400만 원(12/23)
 

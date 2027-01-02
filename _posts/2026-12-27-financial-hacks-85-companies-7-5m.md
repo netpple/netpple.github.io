@@ -4,7 +4,7 @@ version: v1.0
 description: "· 우리·신한·KB·하나 4대 은행 전원 피해 · NHN페이코 606만 명 (단일 최대) · 전자금융·온투 8건에서 회사 자금 60억 원 무단 이체"
 date: 2026-12-27 09:20:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 금융보안
 - 해킹사고
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 9월 말 이후 금융사 85곳+, 750만 건+ 유출 (IT조선 12/27)
 

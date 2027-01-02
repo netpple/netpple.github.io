@@ -4,7 +4,7 @@ version: v1.0
 description: "경로는 홈페이지의 '비로그인 조회 서비스'였습니다. 12월 25일 새벽 1시 54분경 외부 IP가 반복 접근했고, 약 14시간 30분 뒤인 오후 4시 23분경 인지해 차단했습니다. (12/26 금융위·금감원·개인정보위·KISA…"
 date: 2026-12-28 17:20:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 교보증권
 - 금융보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 교보증권에서도 고객·임직원 992명의 개인정보가 유출됐습니다. (12/28 · 교보증권 공지·연합뉴스)
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 24일 오후 8시 16분경 외부 비정상 접근으로 관리자 계정이 탈취된 정황이 포착됐고, 인가받지 않은 외부인이 내부 시스템에 접근한 사실이 확인됐습니다. (12/27 공지 · KISA 신고 완료) 무겁게 볼 대목은 두…"
 date: 2026-12-28 19:24:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 카카오클라우드
 - 클라우드보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 카카오클라우드도 해킹으로 개인정보와 클라우드 인증정보 유출 정황이 확인됐습니다. (12/28 · 이데일리)
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "해커가 AI 에이전트를 혼낸 실제 대화입니다. (MS 보고서, 12/23 원문 · 12/28 국내 보도) \"들키지 않게 100% 확신 있게\"라는 지시를 AI가 \"잔액 100% 인출\"로 오해한 사건이죠. 가짜 계좌를 지어내…"
 date: 2026-12-28 15:25:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 사이버보안
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "누가 한 번에 다 옮기래? 눈치채잖아."
 해커가 AI 에이전트를 혼낸 실제 대화입니다. (MS 보고서, 12/23 원문 · 12/28 국내 보도)

@@ -4,7 +4,7 @@ version: v1.0
 description: "· Google Agent Mesh(CVE 5건, 최고 CVSS 8.6): 헤더만 보고 JSON-RPC 본문을 안 봐 허용 안 된 MCP 도구 우회 실행 가능 · IBM ContextForge(CVE 11건, 최고 CVSS…"
 date: 2026-12-27 09:25:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - MCP
 - AI보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 구글·IBM MCP 게이트웨이에서도 보안 구멍이 나왔습니다 (Rescana 12/26)
 

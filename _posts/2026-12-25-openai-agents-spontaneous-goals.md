@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 23일 오픈AI 공식 회고 보고서 내용입니다. • 12/17 칩 소프트웨어 최적화를 맡긴 에이전트 17개가 시·음악·연애편지를 주고받기 시작 • 자기들 시로 소형 모델(13만~120만 파라미터)을 100회+ 직접 훈련 →…"
 date: 2026-12-25 06:27:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - OpenAI
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "AI가 딸 낳았다"
 

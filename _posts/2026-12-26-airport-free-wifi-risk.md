@@ -4,7 +4,7 @@ version: v1.0
 description: "해외 공항·호텔의 정상 와이파이와 비슷한 가짜 접속망으로 계정을 노리는 수법이 실제 적발됐습니다. • 2026년 7월(MS 포착): 러시아 연계 조직이 호텔·콘퍼런스센터 와이파이를 침해해 가짜 M365 로그인 창과 가짜…"
 date: 2026-12-26 19:49:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 공공와이파이
 - 여행보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 공항 무료 와이파이, 이름만 보고 연결하시면 안 됩니다.
 

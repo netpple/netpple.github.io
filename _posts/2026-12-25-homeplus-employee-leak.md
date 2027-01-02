@@ -4,7 +4,7 @@ version: v1.0
 description: "• 발생: 12/20 16:30 외부 공격자 사내 정보시스템(인트라넷) 불법 접근 • 유출: 이름, 생년월일, 휴대전화번호, 해시 처리된 UID, 암호화된 비밀번호 (고객 정보 유출 정황은 현재 미확인) • 경과: 사고 인지…"
 date: 2026-12-25 13:26:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안
 - 해킹
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 홈플러스, 기업회생절차 밟는 와중에 재직 임직원 전원(약 8,700명) 개인정보 유출.
 

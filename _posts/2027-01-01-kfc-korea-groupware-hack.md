@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 26~28일, KFC코리아 사내 그룹웨어에 외부인이 계정정보로 무단 접속해 문서를 내려받았습니다. 전·현직 임직원의 급여·퇴직급여·계좌번호·주민번호 일부와 협력사 연락처가 유출됐습니다. (개인별 항목 상이 · 피해…"
 date: 2027-01-01 08:38:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -14,7 +14,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 KFC 해킹, 직원급여ㆍ계좌 유출 (12/31 데일리시큐·매일경제)
 

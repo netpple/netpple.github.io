@@ -4,7 +4,7 @@ version: v1.0
 description: "· 미소몰닷컴(GC메디아이·구 유비케어, 회원 3만여 곳): 12/23~24 침입, 사업자정보·세금계산서·면허번호·사용 중인 EMR 정보 등 유출 · 메디스태프(의사·의대생 커뮤니티, 회원 6.5만 명): 12/23~24 취약점…"
 date: 2026-12-29 12:09:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 의료계해킹
 - 개인정보유출
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 의료계 3곳 연쇄 해킹, 12/23~24 이틀 사이 겹쳤습니다.
 

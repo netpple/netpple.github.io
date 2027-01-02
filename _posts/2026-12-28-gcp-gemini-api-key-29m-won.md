@@ -4,7 +4,7 @@ version: v1.0
 description: "구글 클라우드 Cloud Run 환경에서 노출된 Gemini API 키가 무단 사용되면서, 총 약 2,970만 원(5월 22.7만 → 6월 734.6만 → 8/5 하루 약 2,213만)이 청구된 국내 사례입니다. 제보자의 핵심…"
 date: 2026-12-28 19:32:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 구글클라우드
 - Gemini
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 월 2만 원 쓰던 개인 계정에 하루 약 2,213만 원이 청구됐습니다. (12/28 · 데일리시큐 단독)
 

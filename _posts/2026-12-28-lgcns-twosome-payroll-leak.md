@@ -4,7 +4,7 @@ version: v1.0
 description: "투썸플레이스 인사시스템(NextHR) 운영을 맡긴 LG CNS의 고객지원 서비스(G-CSS)가 외부 불법 접근에 뚫렸습니다. 투썸플레이스 공식 안내문에 따르면 주민등록번호, 급여·상여 지급내역, 가족 생년월일, 근태기록 등이…"
 date: 2026-12-28 09:43:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 개인정보유출
 - 공급망보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 급기야, 이번엔 급여정보까지 노출됐습니다. (12/27 · 매일경제 단독)
 

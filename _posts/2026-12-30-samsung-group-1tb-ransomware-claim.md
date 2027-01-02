@@ -4,7 +4,7 @@ version: v1.0
 description: "지난 11월 22일 삼성그룹 내부 데이터 1TB를 탈취했다고 주장한 랜섬웨어 조직 하이플록(HYFLOCK)이, 12월 29일 새벽 다크웹에 \"일부 자료를 공개한다\"는 게시물을 올렸습니다. (12/30 데일리시큐 단독 보도)…"
 date: 2026-12-30 12:03:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 삼성
 - 랜섬웨어
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 삼성그룹 1TB 해킹 주장, 한 달 만에 "일부 공개"
 

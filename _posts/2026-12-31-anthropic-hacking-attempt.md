@@ -4,7 +4,7 @@ version: v1.0
 description: "앤트로픽이 이번 주 침입 시도를 탐지해 차단했습니다. 코드·고객 데이터·모델 가중치 피해는 없었지만, 날짜·수법·공격자 정체는 공개되지 않았습니다. 이번 일이 처음도 아닙니다."
 date: 2026-12-31 12:59:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - Anthropic
 - AI보안
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 헙.. 앤트로픽 해킹 시도. (12/30 로이터)
 

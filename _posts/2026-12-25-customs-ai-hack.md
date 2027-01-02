@@ -4,7 +4,7 @@ version: v1.0
 description: "관세청 ‘여행자 휴대품 세관신고’ 웹이 AI 활용 해킹으로 의심되는 비정상 접근을 받아(12/22 차단), 약 86만 명 정보 노출이 추정된다고 발표했습니다(12/25). • 추정 항목: 성명, 생년월일, 여권번호 앞 3자리(뒤…"
 date: 2026-12-25 15:55:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 관세청
 - AI해킹
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 겨울방학 여행 가는 분들 많으실 텐데 걱정이네요.
 

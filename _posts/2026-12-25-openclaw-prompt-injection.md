@@ -4,7 +4,7 @@ version: v1.0
 description: "• PC 파일 생성·AI 메모리 검색/요약까지 실행 • 상위 모델(Claude Opus 4.6) 교체로도 완전 차단 불가 • 네이버 버드·피클 등 외부 메일·웹을 오가는 AI 비서도 같은 위협권으로 언급"
 date: 2026-12-25 19:32:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 35983
 - AI에이전트
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 오픈클로한테 이메일 확인하랬더니, 메일에 숨어 있던 악성 지시문에 따라 행동했다네요. (본문도 안 열고 제목·미리보기만 읽어도 걸림)
 
