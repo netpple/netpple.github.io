@@ -34,6 +34,8 @@
   font-size: clamp(2rem, 4.3vw, 3.3rem);
   line-height: 1.12;
   letter-spacing: -0.02em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .home-hero__description {
@@ -41,6 +43,8 @@
   max-width: 720px;
   color: rgba(255, 255, 255, 0.88);
   font-size: clamp(0.94rem, 1.5vw, 1.04rem);
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .home-hero__actions {
