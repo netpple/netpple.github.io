@@ -34,7 +34,7 @@ badges:
 
 https://www.news1.kr/it-science/security-hacking/6397062
 
-#공공와이파이 #여행보안 #AI비서 #사이버보안 #피싱주의 #개인정보보호 #AI보안 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#공공와이파이 \#여행보안 \#AI비서 \#사이버보안 \#피싱주의 \#개인정보보호 \#AI보안 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

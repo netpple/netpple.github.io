@@ -31,7 +31,7 @@ API 접근통제 미흡, DELL 과징금 6억 3,400만 원(12/23)
 
 보도자료: https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12759
 
-#API보안 #API접근통제 #개인정보위 #델인터내셔널 #접근통제 #AI보안 #ACP #AIG #AAC #쿼리파이 #지능통제
+\#API보안 \#API접근통제 \#개인정보위 \#델인터내셔널 \#접근통제 \#AI보안 \#ACP \#AIG \#AAC \#쿼리파이 \#지능통제
 
 ## 출처
 

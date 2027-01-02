@@ -27,7 +27,7 @@ Anthropic 측은 계정 재판매·계정 팜 단속 테스트였다고 시인�
 
 직원 PC에 깔린 AI 데스크톱 앱이 사내 네트워크·보안 설정까지 원격으로 훑어 갈 수 있다는 점, 기업 입장에선 가볍게 넘기기 어렵네요.
 
-#Claude #Anthropic #UmberFinch #AI보안 #지능통제AIG #접근통제ACP #쿼리파이
+\#Claude \#Anthropic \#UmberFinch \#AI보안 \#지능통제AIG \#접근통제ACP \#쿼리파이
 
 ## 출처
 

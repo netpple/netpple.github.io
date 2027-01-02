@@ -27,7 +27,7 @@ badges:
 
 .env·키 파일, .gitignore에 제대로 들어가 있나요?
 
-#QueryPie #지능통제AIG #접근통제ACP
+\#QueryPie \#지능통제AIG \#접근통제ACP
 
 ## 출처
 

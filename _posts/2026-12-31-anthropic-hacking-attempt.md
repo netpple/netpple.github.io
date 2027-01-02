@@ -38,7 +38,7 @@ badges:
 전 RAND AI 보안센터 소장(Sella Nevo)은 AFP에 “다른 연구소도 이미 당했는데 탐지만 못 했을 수도 있다”고 말했습니다.
 성능을 끌어올리는 속도만큼, 그 모델을 지키는 보안도 따라잡아야 하는 시점입니다.
 
-#Anthropic #AI보안 #QueryPie #ACP #AIG
+\#Anthropic \#AI보안 \#QueryPie \#ACP \#AIG
 
 ## 출처
 

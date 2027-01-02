@@ -38,7 +38,7 @@ AI를 더 밀도 있게 쓸수록, "누가 어떤 권한으로 어떤 리소스�
 
 https://www.etnews.com/20261222000209
 
-#AI에이전트 #AI보안 #MCP #AIGateway #DB접근제어 #서버접근제어 #K8S접근제어 #MCP접근제어 #모델접근제어 #ACP #AIG #DAC #SAC #KAC #MAC #쿼리파이 #지능통제
+\#AI에이전트 \#AI보안 \#MCP \#AIGateway \#DB접근제어 \#서버접근제어 \#K8S접근제어 \#MCP접근제어 \#모델접근제어 \#ACP \#AIG \#DAC \#SAC \#KAC \#MAC \#쿼리파이 \#지능통제
 
 ## 출처
 

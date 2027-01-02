@@ -29,7 +29,7 @@ badges:
 
 https://www.dailysecu.com/news/articleView.html?idxno=210435
 
-#애플 #보안업데이트 #제로데이 #iOS #쿼리파이 #지능통제
+\#애플 \#보안업데이트 \#제로데이 \#iOS \#쿼리파이 \#지능통제
 
 ## 출처
 

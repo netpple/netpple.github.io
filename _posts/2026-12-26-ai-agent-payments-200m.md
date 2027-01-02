@@ -37,7 +37,7 @@ AI 자동 결제 규격 'x402'(코인베이스 주도)는 12월 4일 누적 2억
 
 https://www.mastercard.com/global/en/news-and-trends/stories/2026/ai-agentic-trust-2026.html
 
-#AI에이전트 #x402 #에이전트결제 #Stripe #Mastercard #에이전트거버넌스 #AI보안 #접근통제 #지능통제 #쿼리파이 #QueryPie
+\#AI에이전트 \#x402 \#에이전트결제 \#Stripe \#Mastercard \#에이전트거버넌스 \#AI보안 \#접근통제 \#지능통제 \#쿼리파이 \#QueryPie
 
 ## 출처
 

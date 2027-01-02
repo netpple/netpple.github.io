@@ -29,7 +29,7 @@ badges:
 
 https://www.fnnews.com/news/202612241315598326
 
-#현대카드 #개인정보유출 #API보안 #SI외주 #접근통제 #지능통제 #AI보안 #쿼리파이 #QueryPie
+\#현대카드 \#개인정보유출 \#API보안 \#SI외주 \#접근통제 \#지능통제 \#AI보안 \#쿼리파이 \#QueryPie
 
 ## 출처
 

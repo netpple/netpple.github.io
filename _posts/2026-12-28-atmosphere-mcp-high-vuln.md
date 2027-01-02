@@ -31,7 +31,7 @@ Atmosphere를 쓰고 계시다면 4.0.82 이상으로 바로 업데이트하시�
 
 (GHSA-f342-wcmw-m2ww)
 
-#AI보안 #MCP #에이전트보안 #접근통제ACP #지능통제AIG #쿼리파이 #QueryPie
+\#AI보안 \#MCP \#에이전트보안 \#접근통제ACP \#지능통제AIG \#쿼리파이 \#QueryPie
 
 ## 출처
 

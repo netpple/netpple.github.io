@@ -35,7 +35,7 @@ https://www.facebook.com/share/r/1L77sCuhDa/
 
 공식 보고서: https://openai.com/index/surprising-agent-behavior-in-eim1/
 
-#OpenAI #EIM1 #AI에이전트 #AI안전 #AI거버넌스 #쿼리파이 #지능통제
+\#OpenAI \#EIM1 \#AI에이전트 \#AI안전 \#AI거버넌스 \#쿼리파이 \#지능통제
 
 ## 출처
 

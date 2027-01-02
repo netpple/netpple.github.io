@@ -29,7 +29,7 @@ badges:
 
 https://mbiz.heraldcorp.com/article/10979841
 
-#AI에이전트 #프롬프트인젝션 #오픈클로 #OpenClaw #AI보안 #지능통제 #쿼리파이
+\#AI에이전트 \#프롬프트인젝션 \#오픈클로 \#OpenClaw \#AI보안 \#지능통제 \#쿼리파이
 
 ## 출처
 

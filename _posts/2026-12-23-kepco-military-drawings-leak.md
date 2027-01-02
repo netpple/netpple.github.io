@@ -29,7 +29,7 @@ badges:
 
 https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8745933&ref=A
 
-#한전 #보안사고 #군사보안 #정보보호 #쿼리파이 #지능통제
+\#한전 \#보안사고 \#군사보안 \#정보보호 \#쿼리파이 \#지능통제
 
 ## 출처
 
