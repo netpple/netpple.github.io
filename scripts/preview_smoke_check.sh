@@ -403,7 +403,7 @@ assert_route_pattern_min_count() {
   echo "[ok] ${route} ${description} -> ${actual}"
 }
 
-assert_home_series_count_matches_docs() {
+assert_home_series_count_matches_toc() {
   local html_file
   local expected
   local actual
@@ -412,11 +412,11 @@ assert_home_series_count_matches_docs() {
   curl -fsSL "${BASE_URL}/" > "${html_file}"
 
   expected="$(
-    find _docs -mindepth 2 -maxdepth 2 -type f -name '*.md' -print \
-      | sed -E 's#^_docs/([^/]+)/.*#\1#' \
-      | sort -u \
-      | wc -l \
-      | tr -d ' '
+    ruby -ryaml -e '
+      toc = YAML.safe_load(File.read("_data/toc.yml"))
+      series = Array(toc).find { |section| section["title"] == "Series" }
+      puts series["links"].size
+    '
   )"
 
   actual="$(
@@ -439,7 +439,7 @@ assert_home_series_count_matches_docs() {
   fi
 
   if [[ "${actual}" != "${expected}" ]]; then
-    fail "/ expected Series home stat ${expected} from docs groups but got ${actual}"
+    fail "/ expected Series home stat ${expected} from _data/toc.yml Series links but got ${actual}"
   fi
 
   echo "[ok] / Series home stat value -> ${actual}"
@@ -448,8 +448,6 @@ assert_home_series_count_matches_docs() {
 assert_home_feature_cards() {
   local html_file
   local card_count
-  local post_count
-  local series_count
   local summary_count
   local cta_count
 
@@ -459,28 +457,20 @@ assert_home_feature_cards() {
   card_count="$(
     (grep -o 'class="home-feature-card"' "${html_file}" || true) | wc -l | tr -d ' '
   )"
-  post_count="$(
-    (grep -o '추천 포스트' "${html_file}" || true) | wc -l | tr -d ' '
-  )"
-  series_count="$(
-    (grep -o '추천 시리즈' "${html_file}" || true) | wc -l | tr -d ' '
-  )"
   summary_count="$(
     (grep -o 'class="home-feature-card__summary"' "${html_file}" || true) | wc -l | tr -d ' '
   )"
   cta_count="$(
-    (grep -Eo '>(포스트 보기|시리즈 보기) →<' "${html_file}" || true) | wc -l | tr -d ' '
+    (grep -Eo '>(카테고리 보기|미국 편 보기|유럽 편 보기|시리즈 보기) →<' "${html_file}" || true) | wc -l | tr -d ' '
   )"
 
   rm -f "${html_file}"
 
-  [[ "${card_count}" == "2" ]] || fail "/ expected 2 home feature cards but got ${card_count}"
-  [[ "${post_count}" == "1" ]] || fail "/ expected 1 recommended post card but got ${post_count}"
-  [[ "${series_count}" == "1" ]] || fail "/ expected 1 recommended series card but got ${series_count}"
-  [[ "${summary_count}" == "2" ]] || fail "/ expected 2 feature-card summary lines but got ${summary_count}"
-  [[ "${cta_count}" == "2" ]] || fail "/ expected 2 feature-card CTA labels but got ${cta_count}"
+  [[ "${card_count}" == "3" ]] || fail "/ expected 3 home feature cards but got ${card_count}"
+  [[ "${summary_count}" == "3" ]] || fail "/ expected 3 feature-card summary lines but got ${summary_count}"
+  [[ "${cta_count}" == "4" ]] || fail "/ expected 4 feature-card CTA labels but got ${cta_count}"
 
-  echo "[ok] / home feature cards -> cards=${card_count}, posts=${post_count}, series=${series_count}"
+  echo "[ok] / home feature cards -> cards=${card_count}, summaries=${summary_count}, ctas=${cta_count}"
 }
 
 assert_home_stats() {
@@ -496,9 +486,9 @@ assert_home_stats() {
     (grep -o 'class="home-stats__item"' "${html_file}" || true) | wc -l | tr -d ' '
   )"
 
-  if [[ "${stats_count}" != "2" ]]; then
+  if [[ "${stats_count}" != "3" ]]; then
     rm -f "${html_file}" "${stats_file}"
-    fail "/ expected 2 home stats but got ${stats_count}"
+    fail "/ expected 3 home stats but got ${stats_count}"
   fi
 
   awk '
@@ -562,8 +552,15 @@ assert_route_contains "/" 'home-hero|home-stats|home-featured-panel|home-announc
 assert_home_stats
 assert_home_feature_cards
 assert_route_not_contains "/" 'home-series-grid|<h2 class="section-heading__title">주요 시리즈</h2>' "legacy home featured series section"
-assert_route_contains "/" 'href="/2023/k8s-1.26-install/"' "home featured install post link"
-assert_route_contains "/" 'href="/docs/istio-in-action/"' "home featured Istio series link"
+assert_route_contains "/" 'href="/categories/ai-security/"' "home featured AIㆍSecurity category link"
+assert_route_contains "/" 'href="/docs/us-cyber-emergency-2026/"' "home featured US cyber emergency series link"
+assert_route_contains "/" 'href="/docs/europe-cyber-emergency-2026/"' "home featured EU cyber emergency series link"
+assert_route_contains "/" 'href="/docs/make-container-without-docker/"' "home featured container hands-on series link"
+assert_route_not_contains "/" 'href="/2023/k8s-1.26-install/"' "legacy home featured install post link"
+assert_route_not_contains "/" 'href="/docs/istio-in-action/"' "legacy home featured Istio series link"
+assert_route_not_contains "/" '블로그 리뉴얼 안내' "stale unpinned home announcement banner"
+assert_route_pattern_count "/" 'class="entry-card"' "6" "home recent post cards"
+assert_route_contains "/" 'home-stats__label\">AIㆍSecurity<' "AIㆍSecurity home stat label"
 assert_route_contains "/announcements/" 'Announcement|현재 노출 중인 공지|entry-card--news' "announcements markers"
 assert_route_contains "/news/" 'entry-card--list' "posts list card markers"
 assert_route_contains "/docs/" 'series-grid|entry-card--list' "series hub markers"
@@ -599,7 +596,7 @@ assert_route_contains "/" '>\s*Posts\s*<' "Posts IA label"
 assert_route_contains "/" '>\s*Series\s*<' "Series IA label"
 assert_route_contains "/" 'home-stats__label\">Series<' "Series home stat label"
 assert_route_contains "/" 'home-stats__meta\">대표 학습 경로로 정리한 시리즈<' "Series home stat helper copy"
-assert_home_series_count_matches_docs
+assert_home_series_count_matches_toc
 assert_route_not_contains "/" '>\s*News\s*<' "legacy News IA label"
 assert_route_not_contains "/" '>\s*Docs\s*<' "legacy Docs IA label"
 assert_nav_not_contains "/" '>\s*GitHub\s*<' "top-nav GitHub link"

@@ -49,6 +49,7 @@ function fail(message) {
       const stats = rect('.home-stats');
       const announcement = rect('.home-announcement');
       const featured = rect('.home-featured-panel') || rect('.home-hero__quickstart') || rect('.home-hero__featured');
+      const featuredHeading = rect('.home-featured-heading');
       const featuredCards = document.querySelectorAll('.home-feature-card').length;
       const announcementTitle = rect('.home-announcement__title');
 
@@ -59,6 +60,7 @@ function fail(message) {
         announcement,
         announcementTitle,
         featured,
+        featuredHeading,
         featuredCards,
         viewportHeight: window.innerHeight,
       };
@@ -67,8 +69,8 @@ function fail(message) {
     if (!result.title || !result.hero || !result.stats || !result.featured) {
       fail(`${viewport.name} is missing required home hero sections`);
     }
-    if (result.featuredCards < 2) {
-      fail(`${viewport.name} expected at least 2 home feature cards but got ${result.featuredCards}`);
+    if (result.featuredCards < 3) {
+      fail(`${viewport.name} expected at least 3 home feature cards but got ${result.featuredCards}`);
     }
 
     if (result.stats.bottom > result.viewportHeight) {
@@ -92,11 +94,14 @@ function fail(message) {
       if (result.featured.top <= result.stats.bottom) {
         fail(`${viewport.name} Start Here overlaps the hero/stats flow when no announcement is active`);
       }
-      if (result.featured.bottom > result.viewportHeight) {
-        fail(`${viewport.name} Start Here falls below first viewport when no announcement is active (${Math.round(result.featured.bottom)} > ${result.viewportHeight})`);
+      if (result.featured.top >= result.viewportHeight) {
+        fail(`${viewport.name} Start Here does not begin in first viewport when no announcement is active (${Math.round(result.featured.top)} >= ${result.viewportHeight})`);
+      }
+      if (!result.featuredHeading || result.featuredHeading.bottom > result.viewportHeight) {
+        fail(`${viewport.name} Start Here heading falls below first viewport when no announcement is active`);
       }
       console.log(
-        `[ok] ${viewport.name} first viewport without announcement: stats=${Math.round(result.stats.bottom)} featured=${Math.round(result.featured.bottom)} viewport=${result.viewportHeight}`
+        `[ok] ${viewport.name} first viewport without announcement: stats=${Math.round(result.stats.bottom)} featuredTop=${Math.round(result.featured.top)} featuredHeadingBottom=${Math.round(result.featuredHeading.bottom)} viewport=${result.viewportHeight}`
       );
     }
 
