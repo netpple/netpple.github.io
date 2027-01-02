@@ -6,13 +6,15 @@ description: 주제별 시리즈와 엔트리를 빠르게 탐색할 수 있는 
 ---
 
 {% assign all_series_pages = site.docs | sort: "date" | reverse %}
-{% assign series_groups = "series-istio|series-container|series-kubernetes|series-data|series-querypie" | split: "|" %}
+{% assign series_groups = "series-istio|series-container|series-kubernetes|series-data|series-querypie|series-us-cyber|series-eu-cyber" | split: "|" %}
 {% assign istio_series_entries = site.docs | where: "label", "istio in action" | sort: "date" | reverse %}
 {% assign container_series_entries = site.docs | where: "label", "도커 없이 컨테이너 만들기" | sort: "date" | reverse %}
 {% assign kubernetes_series_entries = site.docs | where: "label", "쿠버네티스 딥다이브" | sort: "date" | reverse %}
 {% assign data_series_entries = site.docs | where: "label", "데이터중심 애플리케이션" | sort: "date" | reverse %}
 {% assign querypie_series_entries = site.docs | where: "label", "쿼리파이 핸즈온" | sort: "date" | reverse %}
-{% assign series_entries = istio_series_entries | concat: container_series_entries | concat: kubernetes_series_entries | concat: data_series_entries | concat: querypie_series_entries | sort: "date" | reverse %}
+{% assign us_cyber_series_entries = site.docs | where: "label", "미국 사이버 비상사태 시리즈" | sort: "date" | reverse %}
+{% assign eu_cyber_series_entries = site.docs | where: "label", "유럽 사이버 비상사태 시리즈" | sort: "date" | reverse %}
+{% assign series_entries = istio_series_entries | concat: container_series_entries | concat: kubernetes_series_entries | concat: data_series_entries | concat: querypie_series_entries | concat: us_cyber_series_entries | concat: eu_cyber_series_entries | sort: "date" | reverse %}
 {% assign querypie_entry_count = querypie_series_entries | size %}
 {% assign querypie_entry_label = "Series entries" %}
 {% if querypie_entry_count == 1 %}
@@ -31,6 +33,8 @@ description: 주제별 시리즈와 엔트리를 빠르게 탐색할 수 있는 
     <a class="chip" href="#series-kubernetes">쿠버네티스 딥다이브 · {{ kubernetes_series_entries | size }} Series entries</a>
     <a class="chip" href="#series-data">데이터 중심 애플리케이션 설계 · {{ data_series_entries | size }} Series entries</a>
     <a class="chip" href="#series-querypie">쿼리파이 핸즈온 · {{ querypie_entry_count }} {{ querypie_entry_label }}</a>
+    <a class="chip" href="#series-us-cyber">미국 사이버 비상사태 시리즈 · {{ us_cyber_series_entries | size }} Series entries</a>
+    <a class="chip" href="#series-eu-cyber">유럽 사이버 비상사태 시리즈 · {{ eu_cyber_series_entries | size }} Series entries</a>
   </div>
 </section>
 
@@ -62,6 +66,8 @@ description: 주제별 시리즈와 엔트리를 빠르게 탐색할 수 있는 
       <button type="button" class="chip chip--button" aria-pressed="false" aria-controls="series-entry-list" data-series-explorer-preset="쿠버네티스 딥다이브">쿠버네티스 딥다이브 · {{ kubernetes_series_entries | size }} Series entries</button>
       <button type="button" class="chip chip--button" aria-pressed="false" aria-controls="series-entry-list" data-series-explorer-preset="데이터 중심 애플리케이션 설계" data-series-explorer-preset-aliases="데이터중심 애플리케이션">데이터 중심 애플리케이션 설계 · {{ data_series_entries | size }} Series entries</button>
       <button type="button" class="chip chip--button" aria-pressed="false" aria-controls="series-entry-list" data-series-explorer-preset="쿼리파이 핸즈온">쿼리파이 핸즈온 · {{ querypie_entry_count }} {{ querypie_entry_label }}</button>
+      <button type="button" class="chip chip--button" aria-pressed="false" aria-controls="series-entry-list" data-series-explorer-preset="미국 사이버 비상사태 시리즈">미국 사이버 비상사태 시리즈 · {{ us_cyber_series_entries | size }} Series entries</button>
+      <button type="button" class="chip chip--button" aria-pressed="false" aria-controls="series-entry-list" data-series-explorer-preset="유럽 사이버 비상사태 시리즈">유럽 사이버 비상사태 시리즈 · {{ eu_cyber_series_entries | size }} Series entries</button>
     </div>
     <p class="series-explorer__status" role="status" aria-live="polite" data-series-explorer-status>총 {{ series_entries | size }}개 Series entries</p>
     <div id="series-entry-list" class="series-explorer__list" data-series-explorer-list>
@@ -219,6 +225,38 @@ description: 주제별 시리즈와 엔트리를 빠르게 탐색할 수 있는 
         {% endfor %}
       </ol>
       <a class="entry-card__cta" href="{{ site.baseurl }}/docs/querypie-handson/multiple-kubernetes-with-querypie-kac/">엔트리 바로 보기 →</a>
+    </article>
+
+    {% assign latest = us_cyber_series_entries | first %}
+    <article id="series-us-cyber" class="series-card">
+      <div class="series-card__foot">
+        <span>{{ us_cyber_series_entries | size }} Series entries</span>
+        {% if latest %}<span>Latest: {{ latest.date | date: "%Y.%m.%d" }}</span>{% endif %}
+      </div>
+      <h3 class="series-card__title"><a href="{{ site.baseurl }}/docs/us-cyber-emergency-2026/">미국 사이버 비상사태 시리즈 (2026.12)</a></h3>
+      <p class="series-card__description">2026년 12월 미국 5개 주가 연달아 선포한 사이버 비상사태 — 실업보험 포털과 제3자 벤더 공격, 선제적 셧다운, 비상권한을 주별로 정리한 시리즈입니다.</p>
+      <ol class="entry-card__list">
+        {% for series_entry in us_cyber_series_entries %}
+          <li><a href="{{ series_entry.url | prepend: site.baseurl }}">{{ series_entry.title }}</a>{% if series_entry.date %} · {{ series_entry.date | date: "%Y.%m.%d" }}{% endif %}</li>
+        {% endfor %}
+      </ol>
+      <a class="entry-card__cta" href="{{ site.baseurl }}/docs/us-cyber-emergency-2026/">총괄편 보기 →</a>
+    </article>
+
+    {% assign latest = eu_cyber_series_entries | first %}
+    <article id="series-eu-cyber" class="series-card">
+      <div class="series-card__foot">
+        <span>{{ eu_cyber_series_entries | size }} Series entries</span>
+        {% if latest %}<span>Latest: {{ latest.date | date: "%Y.%m.%d" }}</span>{% endif %}
+      </div>
+      <h3 class="series-card__title"><a href="{{ site.baseurl }}/docs/europe-cyber-emergency-2026/">유럽 사이버 비상사태 시리즈 (2026.12)</a></h3>
+      <p class="series-card__description">2026년 12월 유럽 은행 18곳의 서비스 제한과 각국 정부의 선제 격리 대응 — 프랑스·이탈리아·네덜란드·포르투갈·몰타·독일·벨기에·영국·슬로바키아·그리스 사례입니다.</p>
+      <ol class="entry-card__list">
+        {% for series_entry in eu_cyber_series_entries %}
+          <li><a href="{{ series_entry.url | prepend: site.baseurl }}">{{ series_entry.title }}</a>{% if series_entry.date %} · {{ series_entry.date | date: "%Y.%m.%d" }}{% endif %}</li>
+        {% endfor %}
+      </ol>
+      <a class="entry-card__cta" href="{{ site.baseurl }}/docs/europe-cyber-emergency-2026/">총괄편 보기 →</a>
     </article>
   </div>
 </section>
