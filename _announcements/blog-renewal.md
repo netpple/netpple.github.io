@@ -5,7 +5,7 @@ summary: Home, Posts, Series 중심으로 탐색 구조를 다시 정리하고 �
 date: 2026-03-17 08:00:00 +0900
 cta_label: 리뉴얼 내용 보기
 cta_url: /announcements/blog-renewal/
-pinned: true
+pinned: false
 published: true
 ---
 
