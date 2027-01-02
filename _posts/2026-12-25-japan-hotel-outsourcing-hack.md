@@ -4,7 +4,7 @@ version: v1.0
 description: "일본 호텔 체인 토요코인 등이 쓰는 외부 위탁업체(액티밸류즈) 시스템에서 불법 접근이 확인됐습니다. 영향 범위는 210개 기업, 629개 시설(ANA 크라운플라자 히로시마 등 포함)입니다. • 대상: 2026-04-13 ~…"
 date: 2026-12-25 12:59:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안
 - 해킹
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 일본도 해킹 때문에 몸살이네요.
 

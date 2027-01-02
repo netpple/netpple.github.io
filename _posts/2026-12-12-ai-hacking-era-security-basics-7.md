@@ -4,7 +4,7 @@ version: v1.0
 description: "AI가 해킹 속도까지 끌어올리면서, 관리에서 빠진 주변부 시스템들이 잇따라 뚫리고 있습니다. 김승주 교수 칼럼과 미국 NIST·CISA 주요 보안 지침을 기준으로, 지금 바로 점검할 기본기 7가지를 정리했습니다. 1. 정보자산…"
 date: 2026-12-12 08:07:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안사고
 - 접근통제
@@ -13,7 +13,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 [AI 해킹 시대, 지금 점검해야 할 보안 기본기 7가지]
 

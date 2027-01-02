@@ -4,7 +4,7 @@ version: v1.0
 description: "NoSQL, 쿠버네티스, 클라우드, SaaS, AI까지 기술 변화가 워낙 빠르다 보니, 정해진 기준표와 정기 인증만으로 실제 운영 계층의 리스크를 모두 따라가기는 구조적으로 쉽지 않습니다. ISMS나 CSAP, CSP 안전성…"
 date: 2026-12-25 22:19:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 클라우드보안
 - ISMS
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 잇따른 클라우드 사업자 해킹 사고와 관련해 CSP 인증·평가의 실효성 문제가 제기되고 있습니다.
 

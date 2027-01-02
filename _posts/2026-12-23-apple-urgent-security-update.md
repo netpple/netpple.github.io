@@ -4,7 +4,7 @@ version: v1.0
 description: "애플이 현지시간 12/21 iOS·iPadOS·macOS·watchOS 등 주요 제품군 긴급 보안 업데이트를 배포했습니다. ㆍ모바일 백업 제로데이 (높음, CVSS 7.0): 특정 개인 대상 공격 악용 가능성 인지…"
 date: 2026-12-23 13:06:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 애플
 - 보안업데이트
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 애플 전제품, 보안 긴급 업데이트 12/21
 

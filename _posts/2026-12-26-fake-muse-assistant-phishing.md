@@ -4,7 +4,7 @@ version: v1.0
 description: "해외 애플 앱스토어에서 메타의 AI 비서 '뮤즈'를 사칭한 악성 앱들이 발견됐습니다(연구자 공개 시점 4개, 이후 총 5개 확인). 정상 앱처럼 심사를 통과한 뒤 원격 서버 스위치 하나로 화면을 바꿔치기했고, 검색 광고로 공식…"
 date: 2026-12-26 17:50:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 가짜뮤즈
 - 뮤즈
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "가짜 뮤즈", 가짜 비서 조심하세요.
 

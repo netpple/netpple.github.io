@@ -4,7 +4,7 @@ version: v1.0
 description: "크리스마스(12/25) 아침, 미국 거래소 코인베이스에서 회사 자체 자금이 유출됐습니다. 온체인 추적사 추정으로는 약 8,000만~8,600만 달러 규모입니다. (회사 측은 정확한 금액 비공개) 더 눈에 띄는 건 원인입니다."
 date: 2026-12-26 14:22:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 코인베이스
 - 암호화폐
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 코인 연이은 악재, 미국 거래소 1,000억 원대 유출 사고
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "금융감독원이 금융보안 통합관제시스템(FIRST)을 고도화해 ‘위협정보 공유 플랫폼’ 시범운영에 들어갔습니다. 기존에는 금감원·금융보안원이 파악한 정보를 각 금융사에 전달하는 구조였지만, 이제는 금융사가 자체 보안관제에서 탐지한…"
 date: 2026-12-30 19:02:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 금융보안
 - 금융감독원
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 금융권이 해킹 수법을 실시간으로 돌려 보는 ‘공동 방범망’을 오늘(12월 30일) 가동했습니다.
 

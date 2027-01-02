@@ -4,7 +4,7 @@ version: v1.0
 description: "고객 문의 응대를 넘어, 이제 아웃바운드 영업까지 AI 상담원을 투입하는 시도가 나오고 있네요. 기사에서 토스 측은 \"AI 상담원일 경우 AI라고 밝히고 있다\"는 입장입니다. 새로운 시도인 만큼, 앞으로 업계가 같이 맞춰 갈…"
 date: 2026-12-27 11:29:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI영업
 - AI상담원
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 토스페이먼츠, "AI 영업사원" (바이라인네트워크 12/24)
 

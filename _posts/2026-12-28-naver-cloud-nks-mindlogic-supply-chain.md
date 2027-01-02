@@ -4,7 +4,7 @@ version: v1.0
 description: "네이버클라우드 공공기관용 쿠버네티스(NKS) 침해 사고(12/22 발생·12/24 통지)로, 전국 100여 개 대학에 생성형 AI 플랫폼을 공급하는 '마인드로직'의 클러스터 저장소(etcd) 내 인증정보·크리덴셜과…"
 date: 2026-12-28 19:10:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 클라우드보안
 - 공급망보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 클라우드 사고의 파장이 솔루션 공급망으로 번지고 있습니다. (12/28 · 데일리시큐 단독)
 

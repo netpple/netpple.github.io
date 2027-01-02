@@ -4,13 +4,13 @@ version: v1.0
 description: "창업주 지분 전량(39.33%)을 중국계에 9,200억 원에 넘기고, 30일 주총에서 사내이사 4명 전원이 중국계로 선임됐습니다. (잔금 1/8 예정) 재밌는 건 4,000억 원을 댄 중국 ‘킹넷’이 10년간 ‘미르2’ 로열티…"
 date: 2026-12-31 08:06:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 위메이드, 중국에 넘어가나. (12/30 연합뉴스·한국경제)
 

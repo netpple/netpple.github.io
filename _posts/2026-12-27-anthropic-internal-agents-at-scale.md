@@ -4,7 +4,7 @@ version: v1.0
 description: "· 매일 레딧 사용자 수준 메시지 생성 · AI 주도 R&D 비중 51% · 공동창업자: \"넓은 접근 권한이 유용하지만, 잘못 행동하면 위험도 크다\""
 date: 2026-12-27 09:35:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI에이전트
 - 에이전트거버넌스
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 앤트로픽, 사내 AI 에이전트 수십만 개 가동 중 (ZDNet·WSJ 12/24)
 

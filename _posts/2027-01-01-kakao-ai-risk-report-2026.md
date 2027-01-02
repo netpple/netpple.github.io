@@ -4,7 +4,7 @@ version: v1.0
 description: "카카오 8개 계열사가 꼽은 AI 리스크 1위는 개인정보·데이터, 공동 2위는 통제 실패·AI 공격이었습니다. 위험 순위에서 법·규제 대응(4위)보다 앞섰습니다. 보고서에 담긴 계열사 사례와 체크리스트를 보면 방향이 선명합니다.…"
 date: 2027-01-01 09:16:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 카카오 AI 리스크 1위는 ‘개인정보’, 2위는 ‘통제 실패’ (12/31 보고서)
 

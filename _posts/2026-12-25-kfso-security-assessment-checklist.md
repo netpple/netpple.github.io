@@ -4,7 +4,7 @@ version: v1.0
 description: "금보원이 ‘금융보안 수준진단 프레임워크’를 고도화할 예정입니다(12/24). • 진단 범위 확대 — AI 활용·AI 악용 공격·클라우드·제로트러스트 기준 보완 • 중·소형사도 대상 — 회사 규모·특성을 반영한 맞춤형 기준 마련"
 date: 2026-12-25 14:20:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 금융보안
 - 자율보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 금융권 보안 감사 대응, 이제 ‘체크리스트’로는 안 통합니다.
 

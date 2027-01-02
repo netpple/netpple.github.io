@@ -4,7 +4,7 @@ version: v1.0
 description: "국정원이 국가·공공기관에 도입되는 보안제품의 보안기능확인서 발급 시험에 자체 개발 AI 모델 등 AI 기술을 도입한다고 합니다. ㆍ소스코드 분석에 AI를 적용해, 기존 규칙·패턴 탐지로 놓치기 쉬웠던 코드 간 연관성·복합…"
 date: 2026-12-23 09:36:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 보안기능확인서
 - 국정원
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 국정원 보안기능확인서 시험에 AI 활용 (내년 상반기 시범사업)
 

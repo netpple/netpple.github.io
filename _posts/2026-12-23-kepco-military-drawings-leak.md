@@ -4,7 +4,7 @@ version: v1.0
 description: "ㆍ진주 공군교육사령부 건물 배치·배선도 ㆍ사천 제3훈련비행단 서버실·CCTV실 내부 도면 ㆍ강릉 18·충주 19전투비행단 제어센터 실측도"
 date: 2026-12-23 20:08:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 한전
 - 보안사고
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "한전 해킹, 개인정보만 털린 줄 알았는데 공군 부대 도면 400여 건까지 나갔습니다."
 

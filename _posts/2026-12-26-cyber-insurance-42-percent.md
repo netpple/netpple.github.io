@@ -4,7 +4,7 @@ version: v1.0
 description: "• 2025년 기업 사이버보험 계약 7,683건(+42%), 주요 손보사 5곳 상반기 원수보험료 중 종합보험 비중 73.3% • 질문서 대신 외부 노출·패치 누락 등을 실시간 채점(한화손보×시큐리티스코어카드), 모의 침투 테스트…"
 date: 2026-12-26 08:31:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 사이버보험
 - 사이버보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "해킹 공포로 사이버 보험 42% 급증, 보안성적표가 곧 보험료"
 

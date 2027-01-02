@@ -4,14 +4,14 @@ version: v1.0
 description: "12월 8일부터 25일까지 주정부 시스템에 네 차례 공격이 이어졌습니다. 크리스마스 새벽 2시 공격에서는 암호화에 쓰이는 ‘머신키’ 탈취까지 시도됐고, 일부 공무원과 주민 개인정보도 유출됐습니다. 와이오밍주 CIO(제프…"
 date: 2026-12-31 12:41:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 보안사고
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 해킹으로 주 방위군까지 불렀습니다. 미국 와이오밍주 얘기입니다. (12/28 비상사태 선포)
 

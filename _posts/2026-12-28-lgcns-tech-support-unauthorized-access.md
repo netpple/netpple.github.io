@@ -4,7 +4,7 @@ version: v1.0
 description: "대상은 스마트팩토리(FACTOVA), 개발 플랫폼(DevOn), ChatGPT Enterprise, 라이프케어, EAP, DAP-MLDL 등 6개 서비스군입니다. (12/19경 확인) 솔루션 자체나 오픈AI 시스템 침해, AI…"
 date: 2026-12-28 13:42:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - LGCNS
 - 정보보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 LG CNS가 공급·운영하는 B2B 솔루션 6개 서비스군의 '기술지원 문의응대 시스템'에서 비인가 접근 정황이 공지됐습니다. (12/28 · 데일리시큐)
 

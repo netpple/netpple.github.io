@@ -4,14 +4,14 @@ version: v1.0
 description: "https://www.gttkorea.com/news/articleView.html?idxno=27935"
 date: 2026-12-09 17:57:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI에이전트
 - 접근통제
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 BCG 조사에서 기업의 32%가 AI를 통한 민감정보 노출을, 88%가 미승인 AI 사용을 겪었습니다. 에이전트가 시스템과 데이터에 직접 붙는 시대에, AI가 새 표적이라면 결국 데이터·실행 권한을 다루는 AI 접근통제가 먼저 풀려야 할 숙제입니다.
 

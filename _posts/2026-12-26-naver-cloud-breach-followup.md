@@ -4,7 +4,7 @@ version: v1.0
 description: "• 침해 대상: 공공기관용 관리형 쿠버네티스(NKS) 비정상 접근 확인 • 유출 정보: 공식 발표 기준 일부 고객사 관리자 이메일·전화번호 일부 (MBC 공개 고객사 메일엔 '인증정보' 언급도 있어, 정확한 범위는…"
 date: 2026-12-26 19:36:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 네이버클라우드
 - 클라우드보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 네이버클라우드 해킹 후속 정리 (12/25 공지·보도)
 

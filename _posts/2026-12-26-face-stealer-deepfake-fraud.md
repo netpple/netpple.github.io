@@ -4,7 +4,7 @@ version: v1.0
 description: "북한 해커들이 미 연방수사국(FBI)이 '페이스 스틸러(FaceStealer)'라 부른 작전으로 전 세계 1,400명 이상에게서 기밀과 가상화폐 4억 달러(약 5,360억 원) 이상을 빼돌린 정황이 드러났습니다. 수법은 의외로…"
 date: 2026-12-26 19:31:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 사이버보안
 - 페이스스틸러
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 얼굴 훔치는 해킹, 피해액 5,360억 원 (WSJ 보도)
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 25일 일본 디지털청 발표(데일리시큐 12/26 보도)입니다. • 경위: 12월 19일 오류 감지 후 외부 차단, 지자체 전자신청·법인설립 원스톱 서비스 중단 (내년 1월 중 복구 목표) • 규모: 약 30만 명 —…"
 date: 2026-12-26 19:58:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 일본
 - 마이나포털
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 일본판 정부24 ‘마이나포털’ 연계 시스템 해킹, 약 30만 명 유출 가능성
 

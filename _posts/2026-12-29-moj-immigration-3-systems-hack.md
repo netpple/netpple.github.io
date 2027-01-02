@@ -4,7 +4,7 @@ version: v1.0
 description: "출입국 관련 홈페이지 3곳에서 외국인 개인정보 약 39만 8천 건이 유출된 것으로 추정됐습니다. 비자포털 약 35만 2천 건, 하이코리아 약 3만 4천 건, K-ETA 약 1만 2천 건.…"
 date: 2026-12-29 23:21:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 법무부
 - 공공보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 대한민국 법무부가 털린다고? (12/13~19)
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "1. WAF(웹 방화벽) 모드 확인 공격 요청을 막지 않고 기록만 하는 ‘탐지 전용’이면 없는 거나 마찬가지입니다. 실제 차단 정책이 켜져 있는지 보세요. (탐지 전용 상태에서 데이터 7만 6,412건 유출, 두 기간 합산)…"
 date: 2026-12-31 21:18:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 KISA가 공개한 하반기 침해사고 5대 유형을 보고, 오늘 당장 점검할 4가지로 추렸습니다. (12/30 보고서)
 

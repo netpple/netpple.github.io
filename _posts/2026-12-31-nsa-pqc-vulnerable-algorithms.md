@@ -4,13 +4,13 @@ version: v1.0
 description: "🚨 즉시 완화·교체 필요 (최고 위험군) - DSA (구형 전자서명) - 폐기된 Diffie-Hellman 그룹 (IKE 그룹 22, 23, 24 등)"
 date: 2026-12-31 11:30:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 NSA 등 미국 5대 기관이 ‘즉시 조치해야 할 암호 알고리즘’을 실명으로 지목했습니다. (12/30 후속 공동성명)
 

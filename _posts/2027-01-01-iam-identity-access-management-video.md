@@ -4,7 +4,7 @@ version: v1.0
 description: "한 신입 직원의 입사부터 퇴사까지, 스토리 하나로 이 개념 전체를 풀어 주는 28분 영상입니다. (한국어 자동 더빙 지원) 가상의 배달 회사에 ‘사라’가 고객지원 엔지니어로 입사합니다. 노트북과 회사 메일을 받고, 1년 뒤…"
 date: 2027-01-01 11:38:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -14,7 +14,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 IAM(Identity and Access Management, 신원 및 접근 관리)은 ‘누구인지 확인하고(신원), 어디까지 들어갈 수 있는지 관리하는 체계(접근)’입니다.
 

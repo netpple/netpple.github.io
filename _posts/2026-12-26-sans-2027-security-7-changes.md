@@ -4,7 +4,7 @@ version: v1.0
 description: "공격자가 AI로 기계 속도(Machine Speed)로 움직이는 시대에, 기존 보안 운영 방식이 어떻게 바뀌어야 하는지 SANS 에드 스쿠디스가 7가지로 정리했습니다. 1. 모의해킹: 일회성 점검 → 상시 검증(VulnOps)…"
 date: 2026-12-26 22:23:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 사이버보안
 - AI보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 공격은 수분, 승인은 3일. 2027년 보안 7대 변화 (SANS·데일리시큐 12/26)
 

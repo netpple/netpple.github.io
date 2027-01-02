@@ -4,7 +4,7 @@ version: v1.0
 description: "AI 시대에 한국 기업이 헤게모니를 쥘 수 있을까요? - 피클(MAU 100만 돌파): OpenAI · Google · Anthropic · xAI - 네이버 ‘버드’(12/16 출시): 하이퍼클로바X + OpenAI ·…"
 date: 2026-12-24 19:41:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI에이전트
 - 멀티모델
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 "외국산 뇌 장착한 국산 AI비서"
 

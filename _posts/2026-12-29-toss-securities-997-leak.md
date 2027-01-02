@@ -4,7 +4,7 @@ version: v1.0
 description: "오늘(12/29) 토스증권은 대금 정산용 내부 명단 조회 기능이 외부 공개 설문에 잘못 연결된 상태에서, 외부 IP의 비정상적·반복적 조회 시도가 이어지며 전·현직 임직원과 개인 거래처 997명의 정보(이름·마스킹된 계좌번호)가…"
 date: 2026-12-29 15:05:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 토스증권
 - 정보보안
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 토스증권 997명 정보유출, 외부 공개 설문에 내부 명단이 잘못 연결돼 있었습니다.
 

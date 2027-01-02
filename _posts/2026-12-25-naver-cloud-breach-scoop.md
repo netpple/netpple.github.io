@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 23일 침해사고가 발생해 24일 개인정보보호위원회에 신고됐고, 현재 KISA가 조사를 진행 중이라는 내용입니다. 공격 경로, 침해 대상 시스템(내부 업무시스템 vs 클라우드 운영·관리 인프라), 피해 규모와…"
 date: 2026-12-25 18:56:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 네이버클라우드
 - 클라우드보안
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 네이버클라우드 침해사고 관련 데일리시큐 단독 보도가 나왔습니다.
 

@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 5~14일 발생한 같은 사고에 대해 매스프레소가 세 차례(17일 9,490명 → 23일 11만 5,258명 → 24일 5만 5,591명) 공지했습니다. 단순 합산 기준 18만 339명입니다. (중복 여부는 미확인) •…"
 date: 2026-12-26 14:56:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 콴다
 - 개인정보유출
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 9,490명에서 18만 명으로, 콴다 해킹 조사
 

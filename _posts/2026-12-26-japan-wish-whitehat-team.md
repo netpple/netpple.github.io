@@ -4,7 +4,7 @@ version: v1.0
 description: "11월 결정된 '사이버보안 긴급대책 패키지'(예비비 100억 엔, 약 827억 원)의 실행 조직입니다. • 경산성 산하 IPA가 140명 안팎 규모로 AI 구동형 사이버보안 인재거점(WISH) 설치 (12/22) • 최정예…"
 date: 2026-12-26 13:29:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 사이버보안
 - 화이트해커
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 일본 정부가 해킹 대응 화이트해커 집단 'WISH'를 출범시켰습니다.
 

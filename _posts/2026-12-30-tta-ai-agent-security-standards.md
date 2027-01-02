@@ -4,7 +4,7 @@ version: v1.0
 description: "오늘(12월 30일) 한국정보통신기술협회(TTA)가 내년 말까지 AI 에이전트 4대 핵심 보안 표준을 만들겠다고 발표했습니다. AI가 이메일·일정 관리를 넘어 예약·구매·결제까지 대신하는 흐름에 맞춰, 신원 확인부터 결제 사고…"
 date: 2026-12-30 21:23:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - TTA
 - AI에이전트
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI 에이전트 보안 표준, "얼마나 똑똑한가보다 믿고 맡길 수 있는가"
 

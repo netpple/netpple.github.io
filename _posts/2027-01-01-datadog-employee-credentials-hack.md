@@ -4,7 +4,7 @@ version: v1.0
 description: "일반 고객 전체가 아니라, 데이터독 파트너 네트워크(재판매·연동사) 소속 소수 계정에서 난 사고입니다. 12월 29일 탐지된 이번 사고에서 공격자는 유출된 직원 인증정보로 내부 관리용 키(Application Key)에…"
 date: 2027-01-01 11:06:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -14,7 +14,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 데이터독 해킹, 직원 인증정보 유출로 소수 파트너 API 키 노출 (12/31 로이터 · 1/1 ZDNet)
 

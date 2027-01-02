@@ -4,7 +4,7 @@ version: v1.0
 description: "도메인·서버·SSL부터 외환거래·결제까지 운영하는 GMO는 지난 10월 고객정보가 유출되며 100만 달러 협박을 받았습니다. 해킹 공개 전 “경영진과 비공개 연락”을 요청했던 X 계정을 추적하자 북한 ‘IT 노동자’(위장 취업…"
 date: 2027-01-01 12:49:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 일본 대표 IT·인터넷 인프라 대기업 GMO 해킹에서 북한 정황이 나왔습니다. (교도통신 12/30, 연합뉴스 12/31)
 

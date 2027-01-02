@@ -4,7 +4,7 @@ version: v1.0
 description: "AI 음성 합성('딥보이스') 보이스피싱은 이미 국내 실제 피해와 탐지 사례가 나오고 있습니다. (ZDNet Korea 12/24 보도) • SK텔레콤 설명: 3~10초 분량의 음성만으로 말투·억양 재현 가능 • KT·경찰청…"
 date: 2026-12-26 20:19:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 딥보이스
 - 보이스피싱
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 AI가 3~10초면 가족 목소리를 복제합니다.
 

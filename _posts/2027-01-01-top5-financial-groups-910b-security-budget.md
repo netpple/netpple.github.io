@@ -4,7 +4,7 @@ version: v1.0
 description: "눈에 띄는 건 숫자보다 위협을 부르는 말이 바뀐 점입니다. KB 이재근 회장은 AI 에이전트가 금융거래에 쓰이는 환경에서 정상 권한을 악용한 비인가 거래·정보 유출·데이터 변조를 우려했고, 우리은행은 AI 에이전트를 150개…"
 date: 2027-01-01 19:01:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - QueryPie
 - 지능통제AIG
@@ -15,7 +15,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 5대 금융지주가 올해 정보보호 투자·예산을 단순 합산 약 9,100억 원까지 늘립니다.
 

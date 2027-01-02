@@ -4,7 +4,7 @@ version: v1.0
 description: "12월 19일 LG CNS의 기술지원 문의응대 시스템(G-CSS)이 뚫린 같은 사고에서, 투썸플레이스(12/27 공지)에 이어 LG AI연구원(12/29 공지)까지 피해 고객사로 확인됐습니다. 유출 항목을 보면 훨씬 무겁습니다.…"
 date: 2026-12-31 17:22:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - LGCNS
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 LG CNS 해킹 여파, 이번엔 LG AI연구원. (12/31 데일리시큐 단독)
 

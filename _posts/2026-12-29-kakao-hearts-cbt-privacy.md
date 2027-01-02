@@ -4,7 +4,7 @@ version: v1.0
 description: "다른 AI 비서들과 가장 다른 지점은 ‘먼저 안다’는 점입니다. 피클·뮤즈·버드는 내가 따로 열어 일을 시켜야 하지만, 하츠는 카카오톡 대화방 안에 들어와 있습니다. 기기 안에서 도는 온디바이스 AI가 일상 대화의 맥락을…"
 date: 2026-12-29 18:24:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - AI보안
 - 카카오하츠
@@ -16,7 +16,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 카카오 AI 비서 ‘하츠(Hearts)’가 오늘(12/29) 오후 비공개 베타(CBT)를 시작했습니다.
 

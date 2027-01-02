@@ -4,7 +4,7 @@ version: v1.0
 description: "· 12/23 외부 불법 접근 정황 확인, 12/26 안내문 게시 · 가능 항목: 이름·생년월일·ID·연락처·이메일·CI·비밀번호 · 실제 유출 여부·규모: 조사 중(미확인)"
 date: 2026-12-27 09:30:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 부산도시철도
 - 개인정보유출
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 부산도시철도 앱도 개인정보 유출 의심 조사 중 (연합뉴스 12/26)
 

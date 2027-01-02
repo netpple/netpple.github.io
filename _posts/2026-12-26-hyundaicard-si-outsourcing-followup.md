@@ -4,7 +4,7 @@ version: v1.0
 description: "84만 건 유출의 원인이 10년 전 외주 개발 오류였다고 합니다. 2016년 외주업체가 만든 로그인 없는 가맹점 적립률 조회 페이지에서, 화면엔 안 보이지만 API 응답값에 가맹점주…"
 date: 2026-12-26 09:36:00 +09:00
 categories:
-- AI 보안
+- AIㆍSecurity
 tags:
 - 현대카드
 - 개인정보유출
@@ -17,7 +17,7 @@ tags:
 rightpanel: true
 badges:
 - type: info
-  tag: AI 보안
+  tag: AIㆍSecurity
 ---
 현대카드 해킹, 후속 기사가 나왔네요.
 
